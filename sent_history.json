@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.1002/advs.78665",
-    "title": "Chromatin Remodeling of RasGRP3 Underlies Temozolomide Sensitivity in Glioblastoma Organoids.",
-    "sent_at": "2026-11-19T13:46:13.112184Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
-    "doi": "10.64898/2026.11.18.767706",
-    "title": "Spatial and epigenetic programs underlie heterogeneous cellular senescence in the aging liver",
-    "sent_at": "2026-11-19T20:33:18.126548Z",
-    "tier": 2,
-    "kind": "preprint"
-  },
-  {
     "doi": "10.7554/eLife.108797",
     "title": "Explainable machine learning-assisted exploration of chromatin dynamics reveals chromosome-specific response to serum starvation.",
     "sent_at": "2026-11-19T20:33:18.126548Z",
@@ -556,6 +542,20 @@
     "doi": "10.1016/j.isci.2026.118249",
     "title": "Single-cell multiomic analysis of the hypothalamus identifies obesity associated cell-type specific regulatory elements.",
     "sent_at": "2026-11-29T17:07:04.631050Z",
+    "tier": 3,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.11.19.767865",
+    "title": "A Mediator subunit regulates genome stability via direct and indirect transcriptional targets in Candida albicans",
+    "sent_at": "2026-11-29T21:45:07.473756Z",
+    "tier": 3,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1016/j.isci.2026.118010",
+    "title": "Integrating spatial and single-cell multi-omics analysis of induced pluripotent stem cell-derived cervical adenocarcinoma model.",
+    "sent_at": "2026-11-29T21:45:07.473756Z",
     "tier": 3,
     "kind": "journal"
   }
