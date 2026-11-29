@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.11.14.766641",
-    "title": "pH Gradient Drives Redox Reactions in the Nucleolar Caps to Modulate Nucleolar Integrity and Function",
-    "sent_at": "2026-11-19T03:47:47.951801Z",
-    "tier": 2,
-    "kind": "preprint"
-  },
-  {
-    "doi": "10.1016/j.xpro.2026.104968",
-    "title": "Protocol for genome-wide characterization of replication-associated chromatin fountains using replication-associated Micro-C.",
-    "sent_at": "2026-11-19T03:47:47.951801Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.11.17.767007",
     "title": "Regulatory grammar design of tissue-specific enhancers across species",
     "sent_at": "2026-11-19T10:14:29.422170Z",
@@ -556,6 +542,20 @@
     "doi": "10.64898/2026.11.16.767121",
     "title": "Long-lasting chromatin and transcriptional states shape the maintenance of memory ensembles.",
     "sent_at": "2026-11-29T00:01:36.362581Z",
+    "tier": 3,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.11.20.768241",
+    "title": "A harmonized human glioblastoma single-cell chromatin accessibility atlas (snATAC-seq, 10 studies, 67 patients, 1.65M nuclei, 2.08M peaks)",
+    "sent_at": "2026-11-29T03:02:07.940950Z",
+    "tier": 3,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1186/s13059-026-04267-9",
+    "title": "Systematic discovery of potential regulators of transcriptional variability reveals NAP1L1 as a transcriptional stabilizer in mouse ESCs.",
+    "sent_at": "2026-11-29T03:02:07.940950Z",
     "tier": 3,
     "kind": "journal"
   }
