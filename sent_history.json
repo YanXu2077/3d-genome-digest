@@ -1,12 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.11.17.767007",
-    "title": "Regulatory grammar design of tissue-specific enhancers across species",
-    "sent_at": "2026-11-19T10:14:29.422170Z",
-    "tier": 3,
-    "kind": "preprint"
-  },
-  {
     "doi": "10.1016/j.sbi.2026.103436",
     "title": "Bind me if you can: Transcription factor target search in condensed chromatin.",
     "sent_at": "2026-11-19T10:14:29.422170Z",
@@ -556,6 +549,13 @@
     "doi": "10.1186/s13059-026-04267-9",
     "title": "Systematic discovery of potential regulators of transcriptional variability reveals NAP1L1 as a transcriptional stabilizer in mouse ESCs.",
     "sent_at": "2026-11-29T03:02:07.940950Z",
+    "tier": 3,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.1002/jcsm.70433",
+    "title": "Transcriptomic and Epigenomic Profiling Uncovers Shared Muscle-Intrinsic Remodelling Pathways in Spinal Muscular Atrophy and Amyotrophic Lateral Sclerosis.",
+    "sent_at": "2026-11-29T07:51:28.254893Z",
     "tier": 3,
     "kind": "journal"
   }
