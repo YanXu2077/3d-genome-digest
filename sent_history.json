@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.11.17.767299",
-    "title": "FULL-seq reveals isoform-specific regulatory architecture in single cells",
-    "sent_at": "2026-11-19T00:20:22.138958Z",
-    "tier": 3,
-    "kind": "preprint"
-  },
-  {
-    "doi": "10.1126/sciadv.aei5536",
-    "title": "Chromatin loci move coherently due to spatially correlated fluctuations.",
-    "sent_at": "2026-11-19T00:20:22.138958Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.11.14.766641",
     "title": "pH Gradient Drives Redox Reactions in the Nucleolar Caps to Modulate Nucleolar Integrity and Function",
     "sent_at": "2026-11-19T03:47:47.951801Z",
@@ -557,6 +543,20 @@
     "title": "A CCCTC-binding factor (CTCF)-fatty acid desaturase 1 (FADS1) axis regulates oncogenic energy metabolism in hepatocellular carcinoma.",
     "sent_at": "2026-11-28T21:49:17.176835Z",
     "tier": 2,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.11.26.769378",
+    "title": "Reconstructing regulatory histories of cell fate decisions from single-cell lineage and multi-omics",
+    "sent_at": "2026-11-29T00:01:36.362581Z",
+    "tier": 3,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.64898/2026.11.16.767121",
+    "title": "Long-lasting chromatin and transcriptional states shape the maintenance of memory ensembles.",
+    "sent_at": "2026-11-29T00:01:36.362581Z",
+    "tier": 3,
     "kind": "journal"
   }
 ]
