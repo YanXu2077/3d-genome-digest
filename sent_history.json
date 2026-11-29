@@ -1,12 +1,5 @@
 [
   {
-    "doi": "10.1016/j.sbi.2026.103436",
-    "title": "Bind me if you can: Transcription factor target search in condensed chromatin.",
-    "sent_at": "2026-11-19T10:14:29.422170Z",
-    "tier": 2,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.11.16.767207",
     "title": "EHMT1 and EHMT2 Control the Timing of Cortical Neurogenesis Through H3K9me2-Dependent and -Independent Mechanisms",
     "sent_at": "2026-11-19T13:46:13.112184Z",
@@ -556,6 +549,13 @@
     "doi": "10.1002/jcsm.70433",
     "title": "Transcriptomic and Epigenomic Profiling Uncovers Shared Muscle-Intrinsic Remodelling Pathways in Spinal Muscular Atrophy and Amyotrophic Lateral Sclerosis.",
     "sent_at": "2026-11-29T07:51:28.254893Z",
+    "tier": 3,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.1016/j.isci.2026.118281",
+    "title": "Borrelia burgdorferi infection induces characteristic reprogramming in bone marrow cells.",
+    "sent_at": "2026-11-29T13:16:07.689630Z",
     "tier": 3,
     "kind": "journal"
   }
