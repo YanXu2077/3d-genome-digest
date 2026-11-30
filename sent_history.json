@@ -1,12 +1,5 @@
 [
   {
-    "doi": "10.7554/eLife.108797",
-    "title": "Explainable machine learning-assisted exploration of chromatin dynamics reveals chromosome-specific response to serum starvation.",
-    "sent_at": "2026-11-19T20:33:18.126548Z",
-    "tier": 2,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.11.18.767643",
     "title": "AMBER: mapping accessible chromatin associations through barcode seed expansion",
     "sent_at": "2026-11-19T22:29:52.320155Z",
@@ -557,6 +550,13 @@
     "title": "Integrating spatial and single-cell multi-omics analysis of induced pluripotent stem cell-derived cervical adenocarcinoma model.",
     "sent_at": "2026-11-29T21:45:07.473756Z",
     "tier": 3,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.1093/nar/gkag1286",
+    "title": "Viral hijacking of the host 3D genome establishes a pro-tumorigenic program.",
+    "sent_at": "2026-11-30T12:02:33.612073Z",
+    "tier": 1,
     "kind": "journal"
   }
 ]
