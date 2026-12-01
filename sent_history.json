@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.11.15.766730",
-    "title": "YAP1-induced super-enhancer rewiring mediates gene-environment-driven malignant reprogramming and metastatic ecosystem formation in head and neck cancer",
-    "sent_at": "2026-11-20T03:06:48.338535Z",
-    "tier": 2,
-    "kind": "preprint"
-  },
-  {
-    "doi": "10.1073/pnas.2611172123",
-    "title": "Physicochemical microenvironments within biomolecular condensates govern reaction kinetics beyond mass-action effects.",
-    "sent_at": "2026-11-20T03:06:48.338535Z",
-    "tier": 2,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.11.17.766938",
     "title": "Glioblastoma exhibits bidirectional adaptation to treatment through JARID2-associated developmental plasticity",
     "sent_at": "2026-11-20T12:50:00.548407Z",
@@ -556,6 +542,20 @@
     "doi": "10.1093/bioinformatics/btag892",
     "title": "EpiTADformer: A Transformer-Based Model for High-Resolution TAD Boundary Detection Us-ing Epigenomic Signal Embeddings.",
     "sent_at": "2026-11-30T15:18:06.208317Z",
+    "tier": 1,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.11.27.767810",
+    "title": "Nanometer-scale conformational reorganization of the mammalian SWI/SNF complex.",
+    "sent_at": "2026-12-01T02:56:06.208649Z",
+    "tier": 3,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1093/bioinformatics/btag890",
+    "title": "HiCInterpolate: 4D Spatiotemporal Interpolation and Analysis of Hi-C Data for Dynamic Genome Architecture.",
+    "sent_at": "2026-12-01T02:56:06.208649Z",
     "tier": 1,
     "kind": "journal"
   }
