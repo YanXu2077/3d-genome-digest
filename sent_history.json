@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.11.17.766938",
-    "title": "Glioblastoma exhibits bidirectional adaptation to treatment through JARID2-associated developmental plasticity",
-    "sent_at": "2026-11-20T12:50:00.548407Z",
-    "tier": 3,
-    "kind": "preprint"
-  },
-  {
-    "doi": "10.1101/pdb.prot108756",
-    "title": "Mapping the Three-Dimensional Chromatin Structure of the Harpegnathos saltator Brain by Micro-C.",
-    "sent_at": "2026-11-20T12:50:00.548407Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.11.19.766859",
     "title": "Intragenic redistribution of RNA polymerase II licenses epigenetic silencing",
     "sent_at": "2026-11-20T21:52:55.703172Z",
@@ -556,6 +542,20 @@
     "doi": "10.1093/bioinformatics/btag890",
     "title": "HiCInterpolate: 4D Spatiotemporal Interpolation and Analysis of Hi-C Data for Dynamic Genome Architecture.",
     "sent_at": "2026-12-01T02:56:06.208649Z",
+    "tier": 1,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.11.29.769941",
+    "title": "seqMAE: a sequence-based multiomics autoencoder reveals cellular transcription factor binding landscapes",
+    "sent_at": "2026-12-01T06:47:27.746567Z",
+    "tier": 3,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1016/j.molcel.2026.11.011",
+    "title": "Nucleosome organization defines promoter architecture but does not dictate transcriptional output.",
+    "sent_at": "2026-12-01T06:47:27.746567Z",
     "tier": 1,
     "kind": "journal"
   }
