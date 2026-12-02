@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.10.31.763357",
-    "title": "Reference-Guided De Novo Retrieval of 3D Chromatin Organizational Features with Representation Learning.",
-    "sent_at": "2026-11-21T12:35:39.240916Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
-    "doi": "10.64898/2026.11.01.763250",
-    "title": "NAD Metabolism Drives CTCF-Cohesin Chromatin Regulation in EBV-Transformed B-Cells.",
-    "sent_at": "2026-11-21T20:33:12.023866Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.11.20.768104",
     "title": "Single-base 5mC and 5hmC profiling identifies a dynamic 5hmC-to-5mC transition at gene bodies and transcription end sites during neuronal differentiation of mouse embryonic stem cells.",
     "sent_at": "2026-11-22T02:07:01.008760Z",
@@ -556,6 +542,20 @@
     "doi": "10.1093/gpbjnl/qzag115",
     "title": "ZBTB7A and ZBTB7B Play Opposing Roles to Rheostat CTCF-Mediated Chromatin Looping.",
     "sent_at": "2026-12-02T05:43:29.816327Z",
+    "tier": 1,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.01.770512",
+    "title": "The 3' Igh Regulatory Region Interacts with the V(D)J Exon to Control Somatic Hypermutation in cis",
+    "sent_at": "2026-12-02T21:56:33.512910Z",
+    "tier": 1,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1021/acsnano.6c12934",
+    "title": "Zooming into Chromatin Reorganization: Real-Time Condensin-Mediated DNA Remodeling Visualized Using High-Speed Atomic Force Microscopy.",
+    "sent_at": "2026-12-02T21:56:33.512910Z",
     "tier": 1,
     "kind": "journal"
   }
