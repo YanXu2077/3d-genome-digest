@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.11.04.764356",
-    "title": "Optogenetic induction of TAD boundary pairing promotes gene activity.",
-    "sent_at": "2026-11-21T03:10:20.640303Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
-    "doi": "10.64898/2026.11.20.767314",
-    "title": "TrES-seq integrates single-cell RNA and nanobody-based histone mark profiles to decode epigenetic and transcriptional axes of cell identity",
-    "sent_at": "2026-11-21T12:35:39.240916Z",
-    "tier": 3,
-    "kind": "preprint"
-  },
-  {
     "doi": "10.64898/2026.10.31.763357",
     "title": "Reference-Guided De Novo Retrieval of 3D Chromatin Organizational Features with Representation Learning.",
     "sent_at": "2026-11-21T12:35:39.240916Z",
@@ -556,6 +542,20 @@
     "doi": "10.1038/s41598-026-68545-z",
     "title": "Transient topological entanglement of chromatin fiber in human cells during interphase.",
     "sent_at": "2026-12-01T23:03:48.769172Z",
+    "tier": 1,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.11.29.770050",
+    "title": "Engage-and-release visits to transcriptional clusters enable hyperactivation of zygotic genes",
+    "sent_at": "2026-12-02T05:43:29.816327Z",
+    "tier": 1,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1093/gpbjnl/qzag115",
+    "title": "ZBTB7A and ZBTB7B Play Opposing Roles to Rheostat CTCF-Mediated Chromatin Looping.",
+    "sent_at": "2026-12-02T05:43:29.816327Z",
     "tier": 1,
     "kind": "journal"
   }
