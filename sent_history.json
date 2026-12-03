@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.11.20.768104",
-    "title": "Single-base 5mC and 5hmC profiling identifies a dynamic 5hmC-to-5mC transition at gene bodies and transcription end sites during neuronal differentiation of mouse embryonic stem cells.",
-    "sent_at": "2026-11-22T02:07:01.008760Z",
-    "tier": 3,
-    "kind": "preprint"
-  },
-  {
-    "doi": "10.46471/gigabyte.197",
-    "title": "Single-nucleus chromatin accessibility time course of excisional wound repair in rat skin.",
-    "sent_at": "2026-11-22T10:05:24.856278Z",
-    "tier": 3,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.08.04.742596",
     "title": "The CTCF Paralog BORIS Contributes to the Ovarian Cancer Transcriptional Program by Relaxing CTCF-mediated 3D Genome Organization.",
     "sent_at": "2026-11-22T12:32:07.067575Z",
@@ -556,6 +542,20 @@
     "doi": "10.1021/acsnano.6c12934",
     "title": "Zooming into Chromatin Reorganization: Real-Time Condensin-Mediated DNA Remodeling Visualized Using High-Speed Atomic Force Microscopy.",
     "sent_at": "2026-12-02T21:56:33.512910Z",
+    "tier": 1,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.11.30.769319",
+    "title": "Nucleosome-intrinsic energetics can establish a conserved rate-limiting barrier to nucleosome remodeling",
+    "sent_at": "2026-12-03T07:03:20.427967Z",
+    "tier": 2,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1021/acs.jcim.6c02776",
+    "title": "A Minimal Hamiltonian Predicts Genome Architecture across Resolutions and Cell Types.",
+    "sent_at": "2026-12-03T07:03:20.427967Z",
     "tier": 1,
     "kind": "journal"
   }
