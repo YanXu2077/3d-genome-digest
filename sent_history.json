@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.08.04.742596",
-    "title": "The CTCF Paralog BORIS Contributes to the Ovarian Cancer Transcriptional Program by Relaxing CTCF-mediated 3D Genome Organization.",
-    "sent_at": "2026-11-22T12:32:07.067575Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
-    "doi": "10.21203/rs.3.rs-10554770/v1",
-    "title": "P2-seq resolves topology-dependent DNA structural states and their long-range coupling in individual molecules.",
-    "sent_at": "2026-11-22T18:00:42.910677Z",
-    "tier": 3,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.11.12.766196",
     "title": "EPIC2: integrating single-cell chromatin accessibility with human genetics to identify trait-relevant cell types",
     "sent_at": "2026-11-22T20:43:41.497629Z",
@@ -556,6 +542,20 @@
     "doi": "10.1021/acs.jcim.6c02776",
     "title": "A Minimal Hamiltonian Predicts Genome Architecture across Resolutions and Cell Types.",
     "sent_at": "2026-12-03T07:03:20.427967Z",
+    "tier": 1,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.03.771019",
+    "title": "Protein pull-down from nuclear extracts yields functional cohesin and CTCF for single-molecule experiments",
+    "sent_at": "2026-12-03T21:43:12.953482Z",
+    "tier": 1,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1093/nar/gkag1309",
+    "title": "Multi-omic profiling following loss of SWI/SNF reveals global changes in cohesin binding and sensitivity to cohesin perturbation.",
+    "sent_at": "2026-12-03T21:43:12.953482Z",
     "tier": 1,
     "kind": "journal"
   }
