@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.11.20.768047",
-    "title": "Locus-resolved expression and manipulation of human-specific transposable elements reveal their role in timely progression of early brain development",
-    "sent_at": "2026-11-23T14:31:07.861663Z",
-    "tier": 3,
-    "kind": "preprint"
-  },
-  {
-    "doi": "10.1093/nar/gkag1275",
-    "title": "Endogenous variability in transcription factor concentrations shapes their genome-wide occupancy.",
-    "sent_at": "2026-11-23T14:31:07.861663Z",
-    "tier": 2,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.11.20.768217",
     "title": "Intrinsically disordered regions within transcription factors impact DNA binding through both autoinhibition and independent DNA binding",
     "sent_at": "2026-11-23T20:30:30.639131Z",
@@ -556,6 +542,20 @@
     "doi": "10.1093/nar/gkag1240",
     "title": "HP1 dimerization drives the condensation and segregation of H3K9me-marked chromatin.",
     "sent_at": "2026-12-04T17:01:31.148928Z",
+    "tier": 2,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.03.770939",
+    "title": "Znf683 links innate-like T cell differentiation to immune surveillance against liver metastasis",
+    "sent_at": "2026-12-04T21:12:31.147020Z",
+    "tier": 3,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1016/j.molcel.2026.11.002",
+    "title": "CDK9-catalyzed phosphorylation of METTL3 promotes RNA polymerase II pause release and drives tumorigenesis.",
+    "sent_at": "2026-12-04T21:12:31.147020Z",
     "tier": 2,
     "kind": "journal"
   }
