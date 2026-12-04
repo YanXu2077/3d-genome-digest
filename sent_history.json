@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.1016/j.xops.2026.101423",
-    "title": "A Novel TEAD2 Variant Disrupts Eye Development Resulting in Microphthalmia and Ocular Coloboma.",
-    "sent_at": "2026-11-23T02:35:23.378811Z",
-    "tier": 3,
-    "kind": "journal"
-  },
-  {
-    "doi": "10.1002/advs.78662",
-    "title": "TFAP2-Dependent Super-Enhancer Activation of PAX3 Drives Chondrogenic Fate in the Cranial Neural Crest.",
-    "sent_at": "2026-11-23T08:02:42.758418Z",
-    "tier": 3,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.11.20.768047",
     "title": "Locus-resolved expression and manipulation of human-specific transposable elements reveal their role in timely progression of early brain development",
     "sent_at": "2026-11-23T14:31:07.861663Z",
@@ -556,6 +542,20 @@
     "doi": "10.1038/s41477-026-02514-2",
     "title": "A chromatin loop boosts nectaries.",
     "sent_at": "2026-12-04T11:16:32.596722Z",
+    "tier": 2,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.02.770962",
+    "title": "Regulated Subunit Exchange Generates an Alternative RNA Polymerase II Assembly",
+    "sent_at": "2026-12-04T17:01:31.148928Z",
+    "tier": 3,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1093/nar/gkag1240",
+    "title": "HP1 dimerization drives the condensation and segregation of H3K9me-marked chromatin.",
+    "sent_at": "2026-12-04T17:01:31.148928Z",
     "tier": 2,
     "kind": "journal"
   }
