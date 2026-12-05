@@ -1,12 +1,5 @@
 [
   {
-    "doi": "10.1080/21541264.2026.2767353",
-    "title": "Promoter-proximal pausing as a transcription quality control checkpoint.",
-    "sent_at": "2026-11-23T20:30:30.639131Z",
-    "tier": 3,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.11.21.768281",
     "title": "BASIN: Background-Anchored Signal Normalization with Integrated Quality Control for CUT&RUN and CUT&Tag",
     "sent_at": "2026-11-24T02:55:01.718507Z",
@@ -557,6 +550,13 @@
     "title": "Functional interrogation of osteoarthritis-associated regulatory variants and effector genes.",
     "sent_at": "2026-12-05T00:57:33.014344Z",
     "tier": 2,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.1002/alz71965_004462",
+    "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+    "sent_at": "2026-12-05T03:51:42.913223Z",
+    "tier": 1,
     "kind": "journal"
   }
 ]
