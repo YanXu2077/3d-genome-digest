@@ -1,12 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.11.21.768281",
-    "title": "BASIN: Background-Anchored Signal Normalization with Integrated Quality Control for CUT&RUN and CUT&Tag",
-    "sent_at": "2026-11-24T02:55:01.718507Z",
-    "tier": 3,
-    "kind": "preprint"
-  },
-  {
     "doi": "10.1073/pnas.2621340123",
     "title": "A chromatin biology assessment of AlphaFold3.",
     "sent_at": "2026-11-24T02:55:01.718507Z",
@@ -557,6 +550,13 @@
     "title": "Abstract Supplement: Basic Science and Pathogenesis.",
     "sent_at": "2026-12-05T03:51:42.913223Z",
     "tier": 1,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.1002/alz71965_008862",
+    "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+    "sent_at": "2026-12-05T10:37:04.984245Z",
+    "tier": 3,
     "kind": "journal"
   }
 ]
