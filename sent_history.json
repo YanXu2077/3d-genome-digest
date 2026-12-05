@@ -1,12 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.11.20.768217",
-    "title": "Intrinsically disordered regions within transcription factors impact DNA binding through both autoinhibition and independent DNA binding",
-    "sent_at": "2026-11-23T20:30:30.639131Z",
-    "tier": 2,
-    "kind": "preprint"
-  },
-  {
     "doi": "10.1080/21541264.2026.2767353",
     "title": "Promoter-proximal pausing as a transcription quality control checkpoint.",
     "sent_at": "2026-11-23T20:30:30.639131Z",
@@ -556,6 +549,13 @@
     "doi": "10.1016/j.molcel.2026.11.002",
     "title": "CDK9-catalyzed phosphorylation of METTL3 promotes RNA polymerase II pause release and drives tumorigenesis.",
     "sent_at": "2026-12-04T21:12:31.147020Z",
+    "tier": 2,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.11.23.768666",
+    "title": "Functional interrogation of osteoarthritis-associated regulatory variants and effector genes.",
+    "sent_at": "2026-12-05T00:57:33.014344Z",
     "tier": 2,
     "kind": "journal"
   }
