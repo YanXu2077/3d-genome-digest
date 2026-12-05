@@ -1,12 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.11.20.768082",
-    "title": "Integrating CRISPRi perturbation responses and transcription-factor binding priors for regulatory network inference in triple-negative breast cancer",
-    "sent_at": "2026-11-24T14:47:59.323778Z",
-    "tier": 3,
-    "kind": "preprint"
-  },
-  {
     "doi": "10.3389/fbinf.2026.1986674",
     "title": "WLoops: appropriate background model in scale-space representation of Hi-C maps improves detection of chromatin loops.",
     "sent_at": "2026-11-24T14:47:59.323778Z",
@@ -557,6 +550,13 @@
     "title": "Diversity and evolution of three-dimensional genome organization across the tree of life.",
     "sent_at": "2026-12-05T13:42:04.530878Z",
     "tier": 1,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.1126/sciadv.aef2120",
+    "title": "Insight into mechanism and vulnerability from structure of endogenous human noncanonical BAF bound to nucleosome.",
+    "sent_at": "2026-12-05T20:27:29.836153Z",
+    "tier": 2,
     "kind": "journal"
   }
 ]
