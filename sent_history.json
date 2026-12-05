@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.1073/pnas.2621340123",
-    "title": "A chromatin biology assessment of AlphaFold3.",
-    "sent_at": "2026-11-24T02:55:01.718507Z",
-    "tier": 3,
-    "kind": "journal"
-  },
-  {
-    "doi": "10.1146/annurev-genet-022026-092318",
-    "title": "RNA-Guided Genome Organization Across Scales.",
-    "sent_at": "2026-11-24T04:57:52.520429Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.11.20.768082",
     "title": "Integrating CRISPRi perturbation responses and transcription-factor binding priors for regulatory network inference in triple-negative breast cancer",
     "sent_at": "2026-11-24T14:47:59.323778Z",
@@ -557,6 +543,20 @@
     "title": "Abstract Supplement: Basic Science and Pathogenesis.",
     "sent_at": "2026-12-05T10:37:04.984245Z",
     "tier": 3,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.05.27.728299",
+    "title": "Nuclear confinement from matrix stiffness drives epigenomic reprogramming of gingival fibroblasts.",
+    "sent_at": "2026-12-05T13:42:04.530878Z",
+    "tier": 2,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1038/s41559-026-03240-w",
+    "title": "Diversity and evolution of three-dimensional genome organization across the tree of life.",
+    "sent_at": "2026-12-05T13:42:04.530878Z",
+    "tier": 1,
     "kind": "journal"
   }
 ]
