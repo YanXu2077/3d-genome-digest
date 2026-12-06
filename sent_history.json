@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.3389/fbinf.2026.1986674",
-    "title": "WLoops: appropriate background model in scale-space representation of Hi-C maps improves detection of chromatin loops.",
-    "sent_at": "2026-11-24T14:47:59.323778Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
-    "doi": "10.1016/j.molcel.2026.10.037",
-    "title": "A temporal SOX2 engagement cycle at Nanog is linked to molecular crowding and transcriptional states.",
-    "sent_at": "2026-11-24T18:08:18.447420Z",
-    "tier": 2,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.11.23.768294",
     "title": "Automated Transcription Factor Cluster Analysis Toolkit (ATAT)",
     "sent_at": "2026-11-25T00:38:23.320135Z",
@@ -557,6 +543,20 @@
     "title": "Insight into mechanism and vulnerability from structure of endogenous human noncanonical BAF bound to nucleosome.",
     "sent_at": "2026-12-05T20:27:29.836153Z",
     "tier": 2,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.03.769964",
+    "title": "Naïve-to-primed human pluripotent conversion captures the dynamics of large tandem array repression in development and disease",
+    "sent_at": "2026-12-06T03:12:28.207534Z",
+    "tier": 3,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1016/j.bpj.2026.12.003",
+    "title": "H3S10 Phosphorylation Decouples Heterochromatin Protein 1 (HP1) Recognition of K9-Methylated Histone H3 Under Force.",
+    "sent_at": "2026-12-06T03:12:28.207534Z",
+    "tier": 3,
     "kind": "journal"
   }
 ]
