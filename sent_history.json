@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.11.13.762587",
-    "title": "FiberTron enables regulatory variant effect prediction and testing from multi-omic long reads of a single sample",
-    "sent_at": "2026-11-25T02:46:30.977822Z",
-    "tier": 3,
-    "kind": "preprint"
-  },
-  {
-    "doi": "10.1103/yt89-j872",
-    "title": "Visualization of the chromatin structure in intact nuclei of cancer cells using small-angle x-ray scattering.",
-    "sent_at": "2026-11-25T02:46:30.977822Z",
-    "tier": 2,
-    "kind": "journal"
-  },
-  {
     "doi": "10.1038/s42003-026-10760-5",
     "title": "Three-dimensional genome architecture of the pathogenic oomycete Phytophthora capsici provides insights into its chromatin architecture and regulatory complexity.",
     "sent_at": "2026-11-25T11:12:46.960491Z",
@@ -557,6 +543,20 @@
     "title": "A systematic benchmark of Hi-C enhancement deep learning models reveals discordance between contact-map similarity and 3D genome feature recovery.",
     "sent_at": "2026-12-06T13:19:06.896379Z",
     "tier": 1,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.04.771360",
+    "title": "Role of Kdm6a in the regulation of adult cardiomyocyte function and transcriptional landscape",
+    "sent_at": "2026-12-06T21:50:49.079095Z",
+    "tier": 3,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1038/s41467-026-80070-1",
+    "title": "DNA residence time sets an upper size limit for Wadjet plasmid restriction.",
+    "sent_at": "2026-12-06T21:50:49.079095Z",
+    "tier": 2,
     "kind": "journal"
   }
 ]
