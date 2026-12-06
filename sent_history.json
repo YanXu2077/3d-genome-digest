@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.11.23.768294",
-    "title": "Automated Transcription Factor Cluster Analysis Toolkit (ATAT)",
-    "sent_at": "2026-11-25T00:38:23.320135Z",
-    "tier": 2,
-    "kind": "preprint"
-  },
-  {
-    "doi": "10.1103/g3mp-mqmt",
-    "title": "Dynamical mean-field theory of active, self-interacting heteropolymers.",
-    "sent_at": "2026-11-25T00:38:23.320135Z",
-    "tier": 2,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.11.13.762587",
     "title": "FiberTron enables regulatory variant effect prediction and testing from multi-omic long reads of a single sample",
     "sent_at": "2026-11-25T02:46:30.977822Z",
@@ -557,6 +543,20 @@
     "title": "H3S10 Phosphorylation Decouples Heterochromatin Protein 1 (HP1) Recognition of K9-Methylated Histone H3 Under Force.",
     "sent_at": "2026-12-06T03:12:28.207534Z",
     "tier": 3,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.04.771432",
+    "title": "Synthetic dissection identifies sequence and architecture dependencies of a regulatory landscape across evolution",
+    "sent_at": "2026-12-06T13:19:06.896379Z",
+    "tier": 3,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1093/bib/bbag667",
+    "title": "A systematic benchmark of Hi-C enhancement deep learning models reveals discordance between contact-map similarity and 3D genome feature recovery.",
+    "sent_at": "2026-12-06T13:19:06.896379Z",
+    "tier": 1,
     "kind": "journal"
   }
 ]
