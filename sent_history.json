@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.1038/s42003-026-10760-5",
-    "title": "Three-dimensional genome architecture of the pathogenic oomycete Phytophthora capsici provides insights into its chromatin architecture and regulatory complexity.",
-    "sent_at": "2026-11-25T11:12:46.960491Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
-    "doi": "10.64898/2026.11.22.768006",
-    "title": "Full-length transcript architecture reveals RNA fate and regulatory state",
-    "sent_at": "2026-11-25T14:53:03.726769Z",
-    "tier": 3,
-    "kind": "preprint"
-  },
-  {
     "doi": "10.1073/pnas.2533345123",
     "title": "ZCWPW1 organizes telomeric architecture to drive meiotic chromosome movements.",
     "sent_at": "2026-11-25T14:53:03.726769Z",
@@ -557,6 +543,20 @@
     "title": "DNA residence time sets an upper size limit for Wadjet plasmid restriction.",
     "sent_at": "2026-12-06T21:50:49.079095Z",
     "tier": 2,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.06.771626",
+    "title": "Enhancer synteny confers phenotypic robustness during mammalian development",
+    "sent_at": "2026-12-07T15:05:13.327618Z",
+    "tier": 1,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1134/S0006297926601577",
+    "title": "Mechanisms that Change the Position of Genes in the Interphase Nucleus.",
+    "sent_at": "2026-12-07T15:05:13.327618Z",
+    "tier": 1,
     "kind": "journal"
   }
 ]
