@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.1038/s41467-026-78861-7",
-    "title": "Nascent RNA-mediated recruitment and R-loop suppression underlie FUS-driven enhancement of transcription.",
-    "sent_at": "2026-11-25T21:41:56.385036Z",
-    "tier": 2,
-    "kind": "journal"
-  },
-  {
-    "doi": "10.64898/2026.11.24.769043",
-    "title": "scOnion: Cross-Modal Concordance-Aware Joint Analysis of Cells and Features in Single-Cell Multiomic Data",
-    "sent_at": "2026-11-26T00:40:40.511217Z",
-    "tier": 3,
-    "kind": "preprint"
-  },
-  {
     "doi": "10.1002/advs.78976",
     "title": "Interaction-Rich Odorant Receptor Neighborhoods and Olfaction-Dependent Subsocial Behavior in a Parasitoid Wasp.",
     "sent_at": "2026-11-26T00:40:40.511217Z",
@@ -557,6 +543,20 @@
     "title": "Architecture, Motor Function, and Regulation of the Smc5/6 Complex.",
     "sent_at": "2026-12-08T05:00:55.135529Z",
     "tier": 1,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.04.771499",
+    "title": "Fine-scale 3D genome rewiring and quantitative enhancer dependence in mouse germline development",
+    "sent_at": "2026-12-08T18:11:24.091091Z",
+    "tier": 1,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1016/j.molcel.2026.11.020",
+    "title": "Biomolecular condensates compartmentalize calcium signaling via the enrichment of calcium ions.",
+    "sent_at": "2026-12-08T18:11:24.091091Z",
+    "tier": 2,
     "kind": "journal"
   }
 ]
