@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.1073/pnas.2533345123",
-    "title": "ZCWPW1 organizes telomeric architecture to drive meiotic chromosome movements.",
-    "sent_at": "2026-11-25T14:53:03.726769Z",
-    "tier": 2,
-    "kind": "journal"
-  },
-  {
-    "doi": "10.64898/2026.11.24.768880",
-    "title": "Transcriptional activation forms insulation boundaries through cohesin-independent decompaction and cohesin-dependent barrier formation",
-    "sent_at": "2026-11-25T21:41:56.385036Z",
-    "tier": 1,
-    "kind": "preprint"
-  },
-  {
     "doi": "10.1038/s41467-026-78861-7",
     "title": "Nascent RNA-mediated recruitment and R-loop suppression underlie FUS-driven enhancement of transcription.",
     "sent_at": "2026-11-25T21:41:56.385036Z",
@@ -556,6 +542,20 @@
     "doi": "10.1134/S0006297926601577",
     "title": "Mechanisms that Change the Position of Genes in the Interphase Nucleus.",
     "sent_at": "2026-12-07T15:05:13.327618Z",
+    "tier": 1,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.05.770534",
+    "title": "Joint single-cell profiling of DNA methylation, chromatin accessibility, and 3D genome architecture reveals pervasive and context-dependent epigenetic concordance across long-range contacts",
+    "sent_at": "2026-12-08T05:00:55.135529Z",
+    "tier": 1,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1016/j.mocell.2026.100421",
+    "title": "Architecture, Motor Function, and Regulation of the Smc5/6 Complex.",
+    "sent_at": "2026-12-08T05:00:55.135529Z",
     "tier": 1,
     "kind": "journal"
   }
