@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.1126/sciadv.aej7096",
-    "title": "Aclarubicin disrupts RNA polymerase II progression at replication-coupled histone genes.",
-    "sent_at": "2026-11-26T04:09:50.657833Z",
-    "tier": 3,
-    "kind": "journal"
-  },
-  {
-    "doi": "10.64898/2026.11.24.768903",
-    "title": "Structural and functional reference maps of transcriptional enhancers in the developing human cortex",
-    "sent_at": "2026-11-26T11:20:59.612411Z",
-    "tier": 3,
-    "kind": "preprint"
-  },
-  {
     "doi": "10.1038/s41586-026-11275-z",
     "title": "Single-cell variant-to-enhancer-to-gene map for coronary artery disease.",
     "sent_at": "2026-11-26T11:20:59.612411Z",
@@ -557,6 +543,20 @@
     "title": "Tissue-specific chromatin accessibility and co-factor availability together define ASCL1-dependent neural reprogrammability across germ layers during embryogenesis.",
     "sent_at": "2026-12-09T04:45:49.552837Z",
     "tier": 3,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.06.771686",
+    "title": "ARID1A loss reshapes nucleosome occupancy to redistribute TOP2A and modulate etoposide sensitivity",
+    "sent_at": "2026-12-09T20:41:35.571785Z",
+    "tier": 2,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1038/s41594-026-01927-z",
+    "title": "Systirin mediates meiotic sister chromatid cohesion.",
+    "sent_at": "2026-12-09T20:41:35.571785Z",
+    "tier": 2,
     "kind": "journal"
   }
 ]
