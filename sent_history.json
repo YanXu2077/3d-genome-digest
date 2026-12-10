@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.1038/s41586-026-11275-z",
-    "title": "Single-cell variant-to-enhancer-to-gene map for coronary artery disease.",
-    "sent_at": "2026-11-26T11:20:59.612411Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
-    "doi": "10.64898/2026.11.23.768544",
-    "title": "Allele-specific open chromatin analysis revealed allelic bias of alcohol-induced gene expression in human microglia",
-    "sent_at": "2026-11-26T16:51:12.884042Z",
-    "tier": 3,
-    "kind": "preprint"
-  },
-  {
     "doi": "10.1038/s41586-026-11311-y",
     "title": "Transcription from megabase-scale heterochromatin generates neural barcodes.",
     "sent_at": "2026-11-26T16:51:12.884042Z",
@@ -557,6 +543,20 @@
     "title": "Systirin mediates meiotic sister chromatid cohesion.",
     "sent_at": "2026-12-09T20:41:35.571785Z",
     "tier": 2,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.06.771727",
+    "title": "Benchmarking DNA sequence models on molecular features underlying enhancer-promoter communication",
+    "sent_at": "2026-12-10T10:23:20.973248Z",
+    "tier": 2,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1126/sciadv.aeh2302",
+    "title": "HOXA9 reinforces chromatin boundary insulation to maintain leukemia-associated genome architecture.",
+    "sent_at": "2026-12-10T10:23:20.973248Z",
+    "tier": 1,
     "kind": "journal"
   }
 ]
