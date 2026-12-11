@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.1038/s41586-026-11311-y",
-    "title": "Transcription from megabase-scale heterochromatin generates neural barcodes.",
-    "sent_at": "2026-11-26T16:51:12.884042Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
-    "doi": "10.64898/2026.11.24.769040",
-    "title": "Dynamic Transcription Factor Coupling Shapes Adaptive Enhancer Programs Driving Tumour Cell Heterogeneity and Growth",
-    "sent_at": "2026-11-26T21:54:05.551590Z",
-    "tier": 3,
-    "kind": "preprint"
-  },
-  {
     "doi": "10.1186/s13059-026-04264-y",
     "title": "Differential analysis of image-based chromatin tracing data with Dory.",
     "sent_at": "2026-11-26T21:54:05.551590Z",
@@ -557,6 +543,20 @@
     "title": "HOXA9 reinforces chromatin boundary insulation to maintain leukemia-associated genome architecture.",
     "sent_at": "2026-12-10T10:23:20.973248Z",
     "tier": 1,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.09.772735",
+    "title": "Dynamic Transcriptional Hubs Relay Distal Enhancer Activity to Gene Bursting in Live Cells",
+    "sent_at": "2026-12-11T05:51:15.281258Z",
+    "tier": 2,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1016/j.tibs.2026.11.003",
+    "title": "Molecular chaperoning of biomolecular condensation by karyopherin-βs.",
+    "sent_at": "2026-12-11T05:51:15.281258Z",
+    "tier": 2,
     "kind": "journal"
   }
 ]
