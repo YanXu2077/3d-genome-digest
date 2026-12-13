@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.3390/genes17111413",
-    "title": "Integrating CTCF and Histone Modification Profiles Identifies Distinct Chromatin Signatures in Human Cancer Cell Lines.",
-    "sent_at": "2026-11-27T14:12:52.791499Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
-    "doi": "10.64898/2026.11.25.769053",
-    "title": "A Framework for Identifying Determinants of Epigenomic State: Decoding Variable CTCF Occupancy and Contact Frequency",
-    "sent_at": "2026-11-27T21:08:40.562334Z",
-    "tier": 1,
-    "kind": "preprint"
-  },
-  {
     "doi": "10.1002/hem3.70530",
     "title": "Menin maintains enhancer-promoter interactions in a leukemia-specific manner.",
     "sent_at": "2026-11-27T21:08:40.562334Z",
@@ -557,6 +543,20 @@
     "title": "scHiCGNN: per-chromosome graph attention for single-cell Hi-C clustering.",
     "sent_at": "2026-12-13T22:11:19.094066Z",
     "tier": 1,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.10.772900",
+    "title": "STAG2-cohesin maintains enhancer coherence",
+    "sent_at": "2026-12-13T23:50:35.908785Z",
+    "tier": 1,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.3390/ijms272310580",
+    "title": "Multi-Omic Analysis Prioritizes an R-Loop-Associated Gene Program with Prominent Microglial Signals in Focal Cerebral Ischemia-Reperfusion Injury.",
+    "sent_at": "2026-12-13T23:50:35.908785Z",
+    "tier": 3,
     "kind": "journal"
   }
 ]
