@@ -1,12 +1,5 @@
 [
   {
-    "doi": "10.1093/nar/gkag1197",
-    "title": "Androgen stimulation rapidly reorganizes temporal 3D genome and epigenome states to trigger AR-mediated transcription in prostate cancer.",
-    "sent_at": "2026-11-27T04:29:45.197534Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.11.23.767630",
     "title": "Parent-of-origin classification for diploid genomes using Pooch",
     "sent_at": "2026-11-27T10:55:37.906996Z",
@@ -556,6 +549,13 @@
     "doi": "10.1126/sciadv.aei0720",
     "title": "Transcription termination safeguards quiescent chromatin for faithful cell-cycle reentry.",
     "sent_at": "2026-12-12T14:44:58.642422Z",
+    "tier": 1,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.3390/cancers18233914",
+    "title": "Molecular Mechanisms of Three-Dimensional Genome Architecture and Its Implications for Cancer.",
+    "sent_at": "2026-12-13T06:24:27.996743Z",
     "tier": 1,
     "kind": "journal"
   }
