@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.11.23.767630",
-    "title": "Parent-of-origin classification for diploid genomes using Pooch",
-    "sent_at": "2026-11-27T10:55:37.906996Z",
-    "tier": 3,
-    "kind": "preprint"
-  },
-  {
-    "doi": "10.1016/j.jmb.2026.170111",
-    "title": "Drosophila co-insulator proteins Pzg and Chro but not CP190 effectively interact with promoter-proximal insulator-binding protein BEAF from a distance.",
-    "sent_at": "2026-11-27T10:55:37.906996Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
     "doi": "10.3390/genes17111413",
     "title": "Integrating CTCF and Histone Modification Profiles Identifies Distinct Chromatin Signatures in Human Cancer Cell Lines.",
     "sent_at": "2026-11-27T14:12:52.791499Z",
@@ -556,6 +542,20 @@
     "doi": "10.3390/cancers18233914",
     "title": "Molecular Mechanisms of Three-Dimensional Genome Architecture and Its Implications for Cancer.",
     "sent_at": "2026-12-13T06:24:27.996743Z",
+    "tier": 1,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.10.772937",
+    "title": "Enhancer network remodeling sustains developmental transcriptional programs and reveals a CDK7 vulnerability in therapy resistant medulloblastoma.",
+    "sent_at": "2026-12-13T22:11:19.094066Z",
+    "tier": 1,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1093/bioadv/vbag338",
+    "title": "scHiCGNN: per-chromosome graph attention for single-cell Hi-C clustering.",
+    "sent_at": "2026-12-13T22:11:19.094066Z",
     "tier": 1,
     "kind": "journal"
   }
