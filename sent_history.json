@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.1002/hem3.70530",
-    "title": "Menin maintains enhancer-promoter interactions in a leukemia-specific manner.",
-    "sent_at": "2026-11-27T21:08:40.562334Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
-    "doi": "10.64898/2026.11.26.769172",
-    "title": "Genomic conformation reflects epigenetic programming rather than gene expression",
-    "sent_at": "2026-11-27T22:57:20.964494Z",
-    "tier": 1,
-    "kind": "preprint"
-  },
-  {
     "doi": "10.1126/sciadv.aef5318",
     "title": "Principles of locus-specific chromatin remodeling induced by therapeutic DNA integration.",
     "sent_at": "2026-11-27T22:57:20.964494Z",
@@ -557,6 +543,20 @@
     "title": "Multi-Omic Analysis Prioritizes an R-Loop-Associated Gene Program with Prominent Microglial Signals in Focal Cerebral Ischemia-Reperfusion Injury.",
     "sent_at": "2026-12-13T23:50:35.908785Z",
     "tier": 3,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.07.771900",
+    "title": "ChronoRegNet links cellular circadian phase to continuous regulatory dynamics in single-cell multiomics",
+    "sent_at": "2026-12-14T13:56:42.720436Z",
+    "tier": 3,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1038/s41467-026-80297-y",
+    "title": "Single-platform nanopore sequencing enables diploid telomere-to-telomere genome assembly and haplotype-resolved 3D chromatin maps.",
+    "sent_at": "2026-12-14T13:56:42.720436Z",
+    "tier": 2,
     "kind": "journal"
   }
 ]
