@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.11.16.766639",
-    "title": "Pluripotent and differentiated cells display distinct genomic and nuclear landscapes of genome folding variability.",
-    "sent_at": "2026-11-28T03:55:39.475836Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
-    "doi": "10.64898/2026.11.25.769226",
-    "title": "A Tunable Centromere-inheritance Switch Links DNA Replication to Germline Regeneration and Reproductive Aging",
-    "sent_at": "2026-11-28T08:21:35.137515Z",
-    "tier": 3,
-    "kind": "preprint"
-  },
-  {
     "doi": "10.1039/d6cs01040g",
     "title": "Molecular resolution fluorescence imaging: from Abbe to Ångström.",
     "sent_at": "2026-11-28T08:21:35.137515Z",
@@ -557,6 +543,20 @@
     "title": "Polymorphic 3D genome architecture mediated by transposable elements in Drosophila.",
     "sent_at": "2026-12-15T07:54:09.932126Z",
     "tier": 1,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.11.773467",
+    "title": "fourCprimeR automates 4C-seq primer and restriction enzyme pair design for efficient multi-viewpoint experiments",
+    "sent_at": "2026-12-15T11:28:09.082360Z",
+    "tier": 1,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1016/j.tcb.2026.12.001",
+    "title": "When FACT fails, active genes clump together.",
+    "sent_at": "2026-12-15T11:28:09.082360Z",
+    "tier": 2,
     "kind": "journal"
   }
 ]
