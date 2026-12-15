@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.1126/sciadv.aef5318",
-    "title": "Principles of locus-specific chromatin remodeling induced by therapeutic DNA integration.",
-    "sent_at": "2026-11-27T22:57:20.964494Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
-    "doi": "10.64898/2026.11.25.769351",
-    "title": "A human-accelerated enhancer rewires FOXC1-dependent skeletal development",
-    "sent_at": "2026-11-28T03:55:39.475836Z",
-    "tier": 1,
-    "kind": "preprint"
-  },
-  {
     "doi": "10.64898/2026.11.16.766639",
     "title": "Pluripotent and differentiated cells display distinct genomic and nuclear landscapes of genome folding variability.",
     "sent_at": "2026-11-28T03:55:39.475836Z",
@@ -557,6 +543,20 @@
     "title": "Single-platform nanopore sequencing enables diploid telomere-to-telomere genome assembly and haplotype-resolved 3D chromatin maps.",
     "sent_at": "2026-12-14T13:56:42.720436Z",
     "tier": 2,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.11.773309",
+    "title": "Closed, open, and missed: contact transitivity reveals chromatin geometry and recovery efficiency in single-cell Hi-C",
+    "sent_at": "2026-12-15T07:54:09.932126Z",
+    "tier": 1,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1101/gr.281944.126",
+    "title": "Polymorphic 3D genome architecture mediated by transposable elements in Drosophila.",
+    "sent_at": "2026-12-15T07:54:09.932126Z",
+    "tier": 1,
     "kind": "journal"
   }
 ]
