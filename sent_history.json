@@ -1,33 +1,5 @@
 [
   {
-    "doi": "10.1186/s13059-026-04267-9",
-    "title": "Systematic discovery of potential regulators of transcriptional variability reveals NAP1L1 as a transcriptional stabilizer in mouse ESCs.",
-    "sent_at": "2026-11-29T03:02:07.940950Z",
-    "tier": 3,
-    "kind": "journal"
-  },
-  {
-    "doi": "10.1002/jcsm.70433",
-    "title": "Transcriptomic and Epigenomic Profiling Uncovers Shared Muscle-Intrinsic Remodelling Pathways in Spinal Muscular Atrophy and Amyotrophic Lateral Sclerosis.",
-    "sent_at": "2026-11-29T07:51:28.254893Z",
-    "tier": 3,
-    "kind": "journal"
-  },
-  {
-    "doi": "10.1016/j.isci.2026.118281",
-    "title": "Borrelia burgdorferi infection induces characteristic reprogramming in bone marrow cells.",
-    "sent_at": "2026-11-29T13:16:07.689630Z",
-    "tier": 3,
-    "kind": "journal"
-  },
-  {
-    "doi": "10.1016/j.isci.2026.118249",
-    "title": "Single-cell multiomic analysis of the hypothalamus identifies obesity associated cell-type specific regulatory elements.",
-    "sent_at": "2026-11-29T17:07:04.631050Z",
-    "tier": 3,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.11.19.767865",
     "title": "A Mediator subunit regulates genome stability via direct and indirect transcriptional targets in Candida albicans",
     "sent_at": "2026-11-29T21:45:07.473756Z",
@@ -557,6 +529,34 @@
     "title": "Comparative modelling of large-scale 3D genome re-arrangements in different viral infections.",
     "sent_at": "2026-12-16T17:08:42.061303Z",
     "tier": 1,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.13.773664",
+    "title": "Linker histone H1.X Interacts with Non-Homologous End Joining and Promotes DNA Double Strand Break Repair",
+    "sent_at": "2026-12-16T23:17:47.465765Z",
+    "tier": 3,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1021/jacs.6c18311",
+    "title": "NMR-Measured Per-Residue Electrostatic Potentials Reveal the Importance of Arginine-Lysine Balance on the Conformational Ensemble of Disordered Histone H3 Tails in Nucleosome Core Particles",
+    "sent_at": "2026-12-16T23:17:47.465765Z",
+    "tier": 2,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.13.773664",
+    "title": "Linker histone H1.X Interacts with Non-Homologous End Joining and Promotes DNA Double Strand Break Repair",
+    "sent_at": "2026-12-16T23:17:54.603026Z",
+    "tier": 3,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1021/jacs.6c18311",
+    "title": "NMR-Measured Per-Residue Electrostatic Potentials Reveal the Importance of Arginine-Lysine Balance on the Conformational Ensemble of Disordered Histone H3 Tails in Nucleosome Core Particles.",
+    "sent_at": "2026-12-16T23:17:54.603026Z",
+    "tier": 2,
     "kind": "journal"
   }
 ]
