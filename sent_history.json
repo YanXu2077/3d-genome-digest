@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.11.16.767121",
-    "title": "Long-lasting chromatin and transcriptional states shape the maintenance of memory ensembles.",
-    "sent_at": "2026-11-29T00:01:36.362581Z",
-    "tier": 3,
-    "kind": "journal"
-  },
-  {
-    "doi": "10.64898/2026.11.20.768241",
-    "title": "A harmonized human glioblastoma single-cell chromatin accessibility atlas (snATAC-seq, 10 studies, 67 patients, 1.65M nuclei, 2.08M peaks)",
-    "sent_at": "2026-11-29T03:02:07.940950Z",
-    "tier": 3,
-    "kind": "preprint"
-  },
-  {
     "doi": "10.1186/s13059-026-04267-9",
     "title": "Systematic discovery of potential regulators of transcriptional variability reveals NAP1L1 as a transcriptional stabilizer in mouse ESCs.",
     "sent_at": "2026-11-29T03:02:07.940950Z",
@@ -556,6 +542,20 @@
     "doi": "10.1093/bioinformatics/btag939",
     "title": "A Gibbs Sampler for Detecting Significant Chromatin Interactions from ChIA-PET data.",
     "sent_at": "2026-12-16T15:39:24.220532Z",
+    "tier": 1,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.14.771029",
+    "title": "Three-dimensional single-molecule tracking in living cells with isotropic precision of 15 nm",
+    "sent_at": "2026-12-16T17:08:42.061303Z",
+    "tier": 2,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1038/s41540-026-00822-z",
+    "title": "Comparative modelling of large-scale 3D genome re-arrangements in different viral infections.",
+    "sent_at": "2026-12-16T17:08:42.061303Z",
     "tier": 1,
     "kind": "journal"
   }
