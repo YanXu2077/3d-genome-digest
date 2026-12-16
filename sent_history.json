@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.1186/s13578-026-01639-3",
-    "title": "A CCCTC-binding factor (CTCF)-fatty acid desaturase 1 (FADS1) axis regulates oncogenic energy metabolism in hepatocellular carcinoma.",
-    "sent_at": "2026-11-28T21:49:17.176835Z",
-    "tier": 2,
-    "kind": "journal"
-  },
-  {
-    "doi": "10.64898/2026.11.26.769378",
-    "title": "Reconstructing regulatory histories of cell fate decisions from single-cell lineage and multi-omics",
-    "sent_at": "2026-11-29T00:01:36.362581Z",
-    "tier": 3,
-    "kind": "preprint"
-  },
-  {
     "doi": "10.64898/2026.11.16.767121",
     "title": "Long-lasting chromatin and transcriptional states shape the maintenance of memory ensembles.",
     "sent_at": "2026-11-29T00:01:36.362581Z",
@@ -556,6 +542,20 @@
     "doi": "10.1016/j.celrep.2026.118468",
     "title": "Lamins and lineage-relevant transcriptional machinery coordinate gene expression in lineage development.",
     "sent_at": "2026-12-16T05:56:04.759664Z",
+    "tier": 1,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.15.774289",
+    "title": "Changes in transcription factor binding cannot explain the high context-specificity of regulated targets",
+    "sent_at": "2026-12-16T15:39:24.220532Z",
+    "tier": 2,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1093/bioinformatics/btag939",
+    "title": "A Gibbs Sampler for Detecting Significant Chromatin Interactions from ChIA-PET data.",
+    "sent_at": "2026-12-16T15:39:24.220532Z",
     "tier": 1,
     "kind": "journal"
   }
