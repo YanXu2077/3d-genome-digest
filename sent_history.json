@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.1039/d6cs01040g",
-    "title": "Molecular resolution fluorescence imaging: from Abbe to Ångström.",
-    "sent_at": "2026-11-28T08:21:35.137515Z",
-    "tier": 3,
-    "kind": "journal"
-  },
-  {
-    "doi": "10.64898/2026.11.26.769093",
-    "title": "Inferring transcriptional bursting dynamics from scSLAM-seq data",
-    "sent_at": "2026-11-28T13:00:45.334181Z",
-    "tier": 3,
-    "kind": "preprint"
-  },
-  {
     "doi": "10.1186/s12935-026-04457-2",
     "title": "MED1 in cancer: a context-dependent transcriptional regulator.",
     "sent_at": "2026-11-28T13:00:45.334181Z",
@@ -557,6 +543,20 @@
     "title": "When FACT fails, active genes clump together.",
     "sent_at": "2026-12-15T11:28:09.082360Z",
     "tier": 2,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.13.773423",
+    "title": "Multiomic profiling of ReNcell VM differentiation reveals regulatory genome remodeling and prioritizes candidate effector genes for neuropsychiatric and behavioral traits",
+    "sent_at": "2026-12-16T03:56:28.645420Z",
+    "tier": 1,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1002/bies.70215",
+    "title": "How Does Chromatin Architecture Protect DNA From Breaking Under Mechanical Stress?",
+    "sent_at": "2026-12-16T03:56:28.645420Z",
+    "tier": 1,
     "kind": "journal"
   }
 ]
