@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.1186/s12935-026-04457-2",
-    "title": "MED1 in cancer: a context-dependent transcriptional regulator.",
-    "sent_at": "2026-11-28T13:00:45.334181Z",
-    "tier": 2,
-    "kind": "journal"
-  },
-  {
-    "doi": "10.64898/2026.11.23.768730",
-    "title": "Deep Learning-Guided Design of Candidate Synthetic Cis-Regulatory Elements for a TCF7+ Progenitor-Exhausted-like CD8+ T-Cell State",
-    "sent_at": "2026-11-28T21:49:17.176835Z",
-    "tier": 3,
-    "kind": "preprint"
-  },
-  {
     "doi": "10.1186/s13578-026-01639-3",
     "title": "A CCCTC-binding factor (CTCF)-fatty acid desaturase 1 (FADS1) axis regulates oncogenic energy metabolism in hepatocellular carcinoma.",
     "sent_at": "2026-11-28T21:49:17.176835Z",
@@ -556,6 +542,20 @@
     "doi": "10.1002/bies.70215",
     "title": "How Does Chromatin Architecture Protect DNA From Breaking Under Mechanical Stress?",
     "sent_at": "2026-12-16T03:56:28.645420Z",
+    "tier": 1,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.12.773537",
+    "title": "Decoding B-Cell Malignancy Susceptibility Through Integrative 3D Epigenomics",
+    "sent_at": "2026-12-16T05:56:04.759664Z",
+    "tier": 1,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1016/j.celrep.2026.118468",
+    "title": "Lamins and lineage-relevant transcriptional machinery coordinate gene expression in lineage development.",
+    "sent_at": "2026-12-16T05:56:04.759664Z",
     "tier": 1,
     "kind": "journal"
   }
