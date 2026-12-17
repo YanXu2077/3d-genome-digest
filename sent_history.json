@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.1093/bioinformatics/btag892",
-    "title": "EpiTADformer: A Transformer-Based Model for High-Resolution TAD Boundary Detection Us-ing Epigenomic Signal Embeddings.",
-    "sent_at": "2026-11-30T15:18:06.208317Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
-    "doi": "10.64898/2026.11.27.767810",
-    "title": "Nanometer-scale conformational reorganization of the mammalian SWI/SNF complex.",
-    "sent_at": "2026-12-01T02:56:06.208649Z",
-    "tier": 3,
-    "kind": "preprint"
-  },
-  {
     "doi": "10.1093/bioinformatics/btag890",
     "title": "HiCInterpolate: 4D Spatiotemporal Interpolation and Analysis of Hi-C Data for Dynamic Genome Architecture.",
     "sent_at": "2026-12-01T02:56:06.208649Z",
@@ -556,6 +542,20 @@
     "doi": "10.1038/s41586-026-11418-2",
     "title": "Cohesion establishment by CTCF and MCM3.",
     "sent_at": "2026-12-17T12:55:05.087474Z",
+    "tier": 1,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.14.774003",
+    "title": "Histone H4 tail-DNA condensates show acetylation-dependent viscoelastic coupling to single DNA mechanics",
+    "sent_at": "2026-12-17T19:01:29.632760Z",
+    "tier": 2,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1038/s41586-026-11416-4",
+    "title": "Mechanism of WAPL-driven cohesin release and regulation by cellular ligands.",
+    "sent_at": "2026-12-17T19:01:29.632760Z",
     "tier": 1,
     "kind": "journal"
   }
