@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.11.19.767865",
-    "title": "A Mediator subunit regulates genome stability via direct and indirect transcriptional targets in Candida albicans",
-    "sent_at": "2026-11-29T21:45:07.473756Z",
-    "tier": 3,
-    "kind": "preprint"
-  },
-  {
-    "doi": "10.1016/j.isci.2026.118010",
-    "title": "Integrating spatial and single-cell multi-omics analysis of induced pluripotent stem cell-derived cervical adenocarcinoma model.",
-    "sent_at": "2026-11-29T21:45:07.473756Z",
-    "tier": 3,
-    "kind": "journal"
-  },
-  {
     "doi": "10.1093/nar/gkag1286",
     "title": "Viral hijacking of the host 3D genome establishes a pro-tumorigenic program.",
     "sent_at": "2026-11-30T12:02:33.612073Z",
@@ -557,6 +543,20 @@
     "title": "NMR-Measured Per-Residue Electrostatic Potentials Reveal the Importance of Arginine-Lysine Balance on the Conformational Ensemble of Disordered Histone H3 Tails in Nucleosome Core Particles.",
     "sent_at": "2026-12-16T23:17:54.603026Z",
     "tier": 2,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.15.773462",
+    "title": "Structural Backbones of Higher-Order Chromatin Architecture",
+    "sent_at": "2026-12-17T05:43:02.007122Z",
+    "tier": 1,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1007/s12539-026-00898-5",
+    "title": "MCinTAD: Identifying Nested Topologically Associating Domains from Multi-Way Chromatin Interaction Data via Hypergraph Representation and Deep Learning.",
+    "sent_at": "2026-12-17T05:43:02.007122Z",
+    "tier": 1,
     "kind": "journal"
   }
 ]
