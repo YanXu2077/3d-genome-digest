@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.1093/bioinformatics/btag890",
-    "title": "HiCInterpolate: 4D Spatiotemporal Interpolation and Analysis of Hi-C Data for Dynamic Genome Architecture.",
-    "sent_at": "2026-12-01T02:56:06.208649Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
-    "doi": "10.64898/2026.11.29.769941",
-    "title": "seqMAE: a sequence-based multiomics autoencoder reveals cellular transcription factor binding landscapes",
-    "sent_at": "2026-12-01T06:47:27.746567Z",
-    "tier": 3,
-    "kind": "preprint"
-  },
-  {
     "doi": "10.1016/j.molcel.2026.11.011",
     "title": "Nucleosome organization defines promoter architecture but does not dictate transcriptional output.",
     "sent_at": "2026-12-01T06:47:27.746567Z",
@@ -556,6 +542,20 @@
     "doi": "10.1038/s41586-026-11416-4",
     "title": "Mechanism of WAPL-driven cohesin release and regulation by cellular ligands.",
     "sent_at": "2026-12-17T19:01:29.632760Z",
+    "tier": 1,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.15.774316",
+    "title": "The BAF chromatin remodeler pioneers steroid-induced enhancers in Drosophila",
+    "sent_at": "2026-12-17T23:40:25.428600Z",
+    "tier": 3,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1093/bioadv/vbag347",
+    "title": "How read mapping shapes Hi-C loop and TAD detection: a comparative evaluation of BWA and Bowtie2 strategies.",
+    "sent_at": "2026-12-17T23:40:25.428600Z",
     "tier": 1,
     "kind": "journal"
   }
