@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.1093/gpbjnl/qzag115",
-    "title": "ZBTB7A and ZBTB7B Play Opposing Roles to Rheostat CTCF-Mediated Chromatin Looping.",
-    "sent_at": "2026-12-02T05:43:29.816327Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
-    "doi": "10.64898/2026.12.01.770512",
-    "title": "The 3' Igh Regulatory Region Interacts with the V(D)J Exon to Control Somatic Hypermutation in cis",
-    "sent_at": "2026-12-02T21:56:33.512910Z",
-    "tier": 1,
-    "kind": "preprint"
-  },
-  {
     "doi": "10.1021/acsnano.6c12934",
     "title": "Zooming into Chromatin Reorganization: Real-Time Condensin-Mediated DNA Remodeling Visualized Using High-Speed Atomic Force Microscopy.",
     "sent_at": "2026-12-02T21:56:33.512910Z",
@@ -556,6 +542,20 @@
     "doi": "10.7554/eLife.110525",
     "title": "A developmentally regulated long-range enhancer-promoter contact mediates human neural development.",
     "sent_at": "2026-12-18T12:38:10.686543Z",
+    "tier": 1,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.17.774868",
+    "title": "EM-rePAINT maps endogenous proteins onto cellular ultrastructure by correlating DNA-PAINT and electron microscopy",
+    "sent_at": "2026-12-18T18:52:59.324117Z",
+    "tier": 2,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1093/nar/gkag1381",
+    "title": "Polaris: a versatile and efficient framework for chromatin loop annotation from bulk and single-cell contact maps.",
+    "sent_at": "2026-12-18T18:52:59.324117Z",
     "tier": 1,
     "kind": "journal"
   }
