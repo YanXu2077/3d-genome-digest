@@ -1,33 +1,5 @@
 [
   {
-    "doi": "10.1021/acsnano.6c12934",
-    "title": "Zooming into Chromatin Reorganization: Real-Time Condensin-Mediated DNA Remodeling Visualized Using High-Speed Atomic Force Microscopy.",
-    "sent_at": "2026-12-02T21:56:33.512910Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
-    "doi": "10.64898/2026.11.30.769319",
-    "title": "Nucleosome-intrinsic energetics can establish a conserved rate-limiting barrier to nucleosome remodeling",
-    "sent_at": "2026-12-03T07:03:20.427967Z",
-    "tier": 2,
-    "kind": "preprint"
-  },
-  {
-    "doi": "10.1021/acs.jcim.6c02776",
-    "title": "A Minimal Hamiltonian Predicts Genome Architecture across Resolutions and Cell Types.",
-    "sent_at": "2026-12-03T07:03:20.427967Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
-    "doi": "10.64898/2026.12.03.771019",
-    "title": "Protein pull-down from nuclear extracts yields functional cohesin and CTCF for single-molecule experiments",
-    "sent_at": "2026-12-03T21:43:12.953482Z",
-    "tier": 1,
-    "kind": "preprint"
-  },
-  {
     "doi": "10.1093/nar/gkag1309",
     "title": "Multi-omic profiling following loss of SWI/SNF reveals global changes in cohesin binding and sensitivity to cohesin perturbation.",
     "sent_at": "2026-12-03T21:43:12.953482Z",
@@ -556,6 +528,34 @@
     "doi": "10.1093/nar/gkag1381",
     "title": "Polaris: a versatile and efficient framework for chromatin loop annotation from bulk and single-cell contact maps.",
     "sent_at": "2026-12-18T18:52:59.324117Z",
+    "tier": 1,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.1126/sciadv.aei4247",
+    "title": "Developmental programming of asynchronous replication timing orchestrates autosomal monoallelic choices.",
+    "sent_at": "2026-12-18T23:44:19.186775+00:00",
+    "tier": 1,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.18.774843",
+    "title": "PRDM16 couples nuclear architecture to mitotic fidelity to preserve regenerative stromal progenitors",
+    "sent_at": "2026-12-18T23:44:19.186775+00:00",
+    "tier": 2,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.64898/2026.12.18.774843",
+    "title": "PRDM16 couples nuclear architecture to mitotic fidelity to preserve regenerative stromal progenitors",
+    "sent_at": "2026-12-18T23:44:27.316169Z",
+    "tier": 2,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1126/sciadv.aei4247",
+    "title": "Developmental programming of asynchronous replication timing orchestrates autosomal monoallelic choices.",
+    "sent_at": "2026-12-18T23:44:27.316169Z",
     "tier": 1,
     "kind": "journal"
   }
