@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.1038/s41598-026-68545-z",
-    "title": "Transient topological entanglement of chromatin fiber in human cells during interphase.",
-    "sent_at": "2026-12-01T23:03:48.769172Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
-    "doi": "10.64898/2026.11.29.770050",
-    "title": "Engage-and-release visits to transcriptional clusters enable hyperactivation of zygotic genes",
-    "sent_at": "2026-12-02T05:43:29.816327Z",
-    "tier": 1,
-    "kind": "preprint"
-  },
-  {
     "doi": "10.1093/gpbjnl/qzag115",
     "title": "ZBTB7A and ZBTB7B Play Opposing Roles to Rheostat CTCF-Mediated Chromatin Looping.",
     "sent_at": "2026-12-02T05:43:29.816327Z",
@@ -556,6 +542,20 @@
     "doi": "10.1186/s12943-026-02792-6",
     "title": "KIF11 inhibition remodels lineage state and sensitizes castration-resistant prostate cancer to antiandrogen therapy via enhancer-promoter looping.",
     "sent_at": "2026-12-18T05:11:30.662155Z",
+    "tier": 1,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.17.774744",
+    "title": "Separase coordinates nuclear envelope remodelling and lipid homeostasis during mitosis",
+    "sent_at": "2026-12-18T12:38:10.686543Z",
+    "tier": 3,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.7554/eLife.110525",
+    "title": "A developmentally regulated long-range enhancer-promoter contact mediates human neural development.",
+    "sent_at": "2026-12-18T12:38:10.686543Z",
     "tier": 1,
     "kind": "journal"
   }
