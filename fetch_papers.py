@@ -82,15 +82,15 @@ def main():
         cat = (p.get("category") or "").lower()
         if cat and cat not in KEEP_CATEGORIES:
             continue
-        doi = p.get("doi", "")
+        doi = (p.get("doi") or "").strip()
         slim.append({
-            "title": p.get("title", ""),
+            "title": p.get("title") or "",
             "authors": (p.get("authors", "") or "")[:400],
             "date": p.get("date", ""),
             "doi": doi,
             "url": f"https://www.biorxiv.org/content/{doi}v1" if doi else "",
-            "category": p.get("category", ""),
-            "abstract": p.get("abstract", ""),
+            "category": p.get("category") or "",
+            "abstract": p.get("abstract") or "",
         })
 
     # Relevance prescreen: a 7-day window would otherwise hand Claude ~3000

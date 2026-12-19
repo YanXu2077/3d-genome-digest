@@ -6,6 +6,7 @@
 If the corresponding _doi.txt is missing or empty, exits cleanly (no candidate
 for that source today; skip silently)."""
 
+import hashlib
 import json
 import os
 import re
@@ -14,7 +15,9 @@ import urllib.parse
 import urllib.request
 from html import escape
 
-RESEND_API_KEY = os.environ["RESEND_API_KEY"]
+from curate import NO_AI
+
+RESEND_API_KEY = os.environ.get("RESEND_API_KEY")
 TO_EMAIL = os.environ.get("TO_EMAIL", "yanxu2077@gmail.com")
 FROM_EMAIL = os.environ.get("FROM_EMAIL", "onboarding@resend.dev")
 UA = "3d-genome-digest/1.0 (+https://github.com/YanXu2077/3d-genome-digest)"
@@ -43,10 +46,12 @@ def build_html(p, tier, commentary_zh):
     date = escape(p.get("date", ""))
     cat = escape(p.get("category", ""))
     src = escape(p.get("source", "bioRxiv"))
-    url = p.get("url", "")
+    url = escape(p.get("url", ""))
     doi = p.get("doi", "")
     abstract = escape(p.get("abstract", ""))
     note = escape(commentary_zh)
+    rating = f"Tier {tier}" if tier else "关键词筛选"
+    note_html = (f"<h3>中文点评</h3><p>{note}</p>" if tier else f"<p>{NO_AI}</p>")
     src_label = f"{src} ({cat})" if cat else src
 
     scholar_url = "https://scholar.google.com/scholar?q=" + urllib.parse.quote(title_raw)
@@ -59,23 +64,26 @@ def build_html(p, tier, commentary_zh):
 
     return f"""<div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;max-width:680px;line-height:1.55;color:#222;">
   <h2 style="margin:0 0 6px 0;">{title}</h2>
-  <p style="color:#666;margin:0 0 14px 0;font-size:14px;">{authors} &middot; {date} &middot; {src_label} &middot; Tier {tier}</p>
+  <p style="color:#666;margin:0 0 14px 0;font-size:14px;">{authors} &middot; {date} &middot; {src_label} &middot; {rating}</p>
   <p style="font-size:14px;">{links_html}</p>
-  <h3 style="margin-top:22px;">中文点评</h3>
-  <p>{note}</p>
+  {note_html}
   <h3 style="margin-top:22px;">Abstract</h3>
   <p>{abstract}</p>
 </div>"""
 
 
-def send(subject, html):
+def send(subject, html, doi):
+    if os.environ.get("DIGEST_PREVIEW") == "true" or not RESEND_API_KEY:
+        raise RuntimeError("Email delivery disabled")
     payload = json.dumps({
         "from": FROM_EMAIL, "to": TO_EMAIL, "subject": subject, "html": html,
     }).encode("utf-8")
+    key = hashlib.sha256(f"{TO_EMAIL}:{doi.casefold()}".encode()).hexdigest()
     req = urllib.request.Request(
         "https://api.resend.com/emails", data=payload,
         headers={"Authorization": f"Bearer {RESEND_API_KEY}",
                  "Content-Type": "application/json",
+                 "Idempotency-Key": f"digest/{key}",
                  "User-Agent": UA, "Accept": "application/json"},
         method="POST",
     )
@@ -98,29 +106,35 @@ def main():
     commentary = read_text(f"/tmp/{KIND}_commentary.txt")
 
     if not doi:
-        print(f"[{KIND}] no DOI written by Claude — no candidate for this source today, skipping")
+        print(f"[{KIND}] no selection, skipping")
         return  # graceful skip
 
     with open("/tmp/papers.json", encoding="utf-8") as f:
         pool = json.load(f)
     papers = pool.get("papers", [])
 
-    paper = next((p for p in papers if p.get("doi", "") == doi), None)
-    if paper is None:
-        # Claude wrote a DOI but it doesn't match the pool — fallback
-        print(f"[{KIND}] DOI {doi!r} not found in pool, skipping", file=sys.stderr)
+    source = "bioRxiv" if KIND == "preprint" else "PubMed"
+    paper = next((p for p in papers if p.get("doi") == doi and p.get("source") == source), None)
+    with open("sent_history.json", encoding="utf-8") as f:
+        seen = {entry["doi"].strip().casefold() for entry in json.load(f)}
+    if paper is None or doi.casefold() in seen:
+        print(f"[{KIND}] unknown, wrong-source or already delivered selection, skipping")
         return
-
-    try:
+    if not tier_raw and commentary == NO_AI and paper.get("abstract", "").strip():
+        tier = None
+    elif tier_raw in ("1", "2", "3") and commentary:
         tier = int(tier_raw)
-    except ValueError:
-        tier = 4
+    else:
+        raise ValueError("Incomplete digest selection")
 
     title = paper.get("title", "(untitled)")
     subject = truncate(f"[{LABEL}] {title}", 100)
     html = build_html(paper, tier, commentary)
-    resp = send(subject, html)
-    print(f"Sent: {subject} [Tier {tier}] (id={resp.get('id')})")
+    if os.environ.get("DIGEST_PREVIEW") == "true":
+        print(f"[{KIND}] preview rendered ({len(html)} characters), delivery disabled")
+        return
+    resp = send(subject, html, doi)
+    print(f"Sent: {KIND} (id={resp.get('id')})")
 
     # Append to /tmp/sent_this_run.json so update_history step picks both
     sent_path = "/tmp/sent_this_run.json"
@@ -137,15 +151,4 @@ def main():
 
 
 if __name__ == "__main__":
-    try:
-        main()
-    except Exception:
-        import traceback
-        tb = traceback.format_exc()
-        print(tb, file=sys.stderr)
-        try:
-            send(f"[3D Genome Daily] FAILED — {KIND} email crashed",
-                 f"<pre>{escape(tb)}</pre>")
-        except Exception:
-            pass
-        sys.exit(1)
+    main()

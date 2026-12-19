@@ -42,11 +42,16 @@ def main():
         p.setdefault("source", "PubMed")
         papers.append(p)
 
-    # Dedupe by DOI/URL/title
-    seen = set()
+    # Exclude sent DOIs before ranking and before the model sees the pool.
+    with open("sent_history.json", encoding="utf-8") as f:
+        seen = {entry["doi"].strip().casefold() for entry in json.load(f)}
+    seen.discard("")
     deduped = []
     for p in papers:
-        key = (p.get("doi") or p.get("url") or p.get("title", ""))[:100]
+        key = (p.get("doi") or "").strip().casefold()
+        if not key or not p.get("title") or not p.get("url"):
+            continue
+        p["abstract"] = p.get("abstract") or ""
         if key in seen:
             continue
         seen.add(key)
@@ -84,7 +89,7 @@ def main():
     print(f"URL validation: checked {len(needs_check_idx)}, skipped(trusted) {skipped_count} | dropped: {drops_summary} | kept {len(keepers)}/{len(deduped)}",
           file=sys.stderr)
 
-    # With a 7-day lookback the pool gets large. Rank by topic-keyword density
+    # Rank by topic-keyword density
     # and keep the strongest N per source so Claude sees depth, not noise.
     RELEVANT = (
         "hi-c", "micro-c", "microc", "loop extrusion", "cohesin", "ctcf", "tad",
@@ -117,7 +122,7 @@ def main():
         "papers": keepers,
         "url_validation": {
             "kept": len(keepers),
-            "dropped": len(deduped) - len(keepers),
+            "dropped": sum(drop_count_by_source.values()),
             "dropped_by_source": drop_count_by_source,
         },
     }
