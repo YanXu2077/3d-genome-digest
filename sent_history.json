@@ -1,12 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.12.02.770982",
-    "title": "Nonequilibrium dynamics of Pol II clusters unify condensate-mediated and diffusion-limited transcription",
-    "sent_at": "2026-12-04T06:52:17.754197Z",
-    "tier": 2,
-    "kind": "preprint"
-  },
-  {
     "doi": "10.1371/journal.pgen.1012394",
     "title": "DeHierTAD: A novel algorithm for decoding deeply hierarchical TADs using Hi-C data.",
     "sent_at": "2026-12-04T06:52:17.754197Z",
@@ -556,6 +549,13 @@
     "doi": "10.1111/jnc.70603",
     "title": "Cytoskeleton-Chromatin Coupling at the Nuclear Interface Shapes Genome Organization and Transcription: From Established Consensus to Emerging Avenues in Neural Research.",
     "sent_at": "2026-12-19T11:53:25.160114Z",
+    "tier": null,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.1093/nar/gkag1377",
+    "title": "ContextTAD: context-aware boundary learning for TAD calling from Hi-C contact maps.",
+    "sent_at": "2026-12-19T16:55:52.437068Z",
     "tier": null,
     "kind": "journal"
   }
