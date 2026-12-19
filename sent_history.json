@@ -1,12 +1,5 @@
 [
   {
-    "doi": "10.1093/nar/gkag1309",
-    "title": "Multi-omic profiling following loss of SWI/SNF reveals global changes in cohesin binding and sensitivity to cohesin perturbation.",
-    "sent_at": "2026-12-03T21:43:12.953482Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.12.02.770982",
     "title": "Nonequilibrium dynamics of Pol II clusters unify condensate-mediated and diffusion-limited transcription",
     "sent_at": "2026-12-04T06:52:17.754197Z",
@@ -557,6 +550,13 @@
     "title": "Developmental programming of asynchronous replication timing orchestrates autosomal monoallelic choices.",
     "sent_at": "2026-12-18T23:44:27.316169Z",
     "tier": 1,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.1111/jnc.70603",
+    "title": "Cytoskeleton-Chromatin Coupling at the Nuclear Interface Shapes Genome Organization and Transcription: From Established Consensus to Emerging Avenues in Neural Research.",
+    "sent_at": "2026-12-19T11:53:25.160114Z",
+    "tier": null,
     "kind": "journal"
   }
 ]
