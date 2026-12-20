@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.1038/s41477-026-02514-2",
-    "title": "A chromatin loop boosts nectaries.",
-    "sent_at": "2026-12-04T11:16:32.596722Z",
-    "tier": 2,
-    "kind": "journal"
-  },
-  {
-    "doi": "10.64898/2026.12.02.770962",
-    "title": "Regulated Subunit Exchange Generates an Alternative RNA Polymerase II Assembly",
-    "sent_at": "2026-12-04T17:01:31.148928Z",
-    "tier": 3,
-    "kind": "preprint"
-  },
-  {
     "doi": "10.1093/nar/gkag1240",
     "title": "HP1 dimerization drives the condensation and segregation of H3K9me-marked chromatin.",
     "sent_at": "2026-12-04T17:01:31.148928Z",
@@ -557,6 +543,20 @@
     "title": "Harnessing haplotype-resolved genome assemblies to unveil allelic imbalance in heterozygous plants.",
     "sent_at": "2026-12-20T05:29:15.263079Z",
     "tier": 3,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.18.775295",
+    "title": "Allele-resolved maps of imprinted gene regulation in the hypothalamus test the kinship theory across mammals",
+    "sent_at": "2026-12-20T07:56:23.705430Z",
+    "tier": 1,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1016/j.isci.2026.118469",
+    "title": "YAP1-2α-TAZ heterodimerization promotes BRD4-associated LLPS-like assembly at candidate super enhancers and cancer cell malignancy.",
+    "sent_at": "2026-12-20T07:56:23.705430Z",
+    "tier": 2,
     "kind": "journal"
   }
 ]
