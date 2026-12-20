@@ -1,12 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.12.01.770484",
-    "title": "ZNF638 protects long neural genes from passenger retroelements",
-    "sent_at": "2026-12-04T11:16:32.596722Z",
-    "tier": 3,
-    "kind": "preprint"
-  },
-  {
     "doi": "10.1038/s41477-026-02514-2",
     "title": "A chromatin loop boosts nectaries.",
     "sent_at": "2026-12-04T11:16:32.596722Z",
@@ -556,6 +549,13 @@
     "doi": "10.1111/1749-4877.70262",
     "title": "Multi-Organ Transcriptomic and Epigenomic Analyses Reveal Differential Molecular Responses to mRNA and Recombinant Protein Vaccines.",
     "sent_at": "2026-12-20T00:48:15.230037Z",
+    "tier": 3,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.1016/j.xplc.2026.102262",
+    "title": "Harnessing haplotype-resolved genome assemblies to unveil allelic imbalance in heterozygous plants.",
+    "sent_at": "2026-12-20T05:29:15.263079Z",
     "tier": 3,
     "kind": "journal"
   }
