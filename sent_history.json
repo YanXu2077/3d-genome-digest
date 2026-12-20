@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.1002/alz71965_004462",
-    "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-    "sent_at": "2026-12-05T03:51:42.913223Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
-    "doi": "10.1002/alz71965_008862",
-    "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-    "sent_at": "2026-12-05T10:37:04.984245Z",
-    "tier": 3,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.05.27.728299",
     "title": "Nuclear confinement from matrix stiffness drives epigenomic reprogramming of gingival fibroblasts.",
     "sent_at": "2026-12-05T13:42:04.530878Z",
@@ -558,5 +544,19 @@
     "sent_at": "2026-12-20T18:42:37.349490Z",
     "tier": 3,
     "kind": "preprint"
+  },
+  {
+    "doi": "10.64898/2026.12.17.774738",
+    "title": "A divergent TATA box-binding protein is essential for protein coding gene transcription in Toxoplasma gondii",
+    "sent_at": "2026-12-20T23:46:29.319784Z",
+    "tier": 3,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1016/j.jhepr.2026.102134",
+    "title": "Nuclear Speckles Drive Hepatitis Delta Virus Replication via hnRNP K.",
+    "sent_at": "2026-12-20T23:46:29.319784Z",
+    "tier": 3,
+    "kind": "journal"
   }
 ]
