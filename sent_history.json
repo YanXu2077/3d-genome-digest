@@ -1,12 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.11.23.768666",
-    "title": "Functional interrogation of osteoarthritis-associated regulatory variants and effector genes.",
-    "sent_at": "2026-12-05T00:57:33.014344Z",
-    "tier": 2,
-    "kind": "journal"
-  },
-  {
     "doi": "10.1002/alz71965_004462",
     "title": "Abstract Supplement: Basic Science and Pathogenesis.",
     "sent_at": "2026-12-05T03:51:42.913223Z",
@@ -556,6 +549,13 @@
     "doi": "10.64898/2026.12.14.773710",
     "title": "A network of transposable elements regulates the inflammatory response in human sepsis",
     "sent_at": "2026-12-20T14:23:18.915691Z",
+    "tier": 3,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.64898/2026.12.13.772483",
+    "title": "Mechanistically distinct chromatinopathies converge on hypomethylated regulatory elements",
+    "sent_at": "2026-12-20T18:42:37.349490Z",
     "tier": 3,
     "kind": "preprint"
   }
