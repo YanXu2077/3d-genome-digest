@@ -1,12 +1,5 @@
 [
   {
-    "doi": "10.1016/j.molcel.2026.11.002",
-    "title": "CDK9-catalyzed phosphorylation of METTL3 promotes RNA polymerase II pause release and drives tumorigenesis.",
-    "sent_at": "2026-12-04T21:12:31.147020Z",
-    "tier": 2,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.11.23.768666",
     "title": "Functional interrogation of osteoarthritis-associated regulatory variants and effector genes.",
     "sent_at": "2026-12-05T00:57:33.014344Z",
@@ -558,5 +551,12 @@
     "sent_at": "2026-12-20T12:46:26.709521Z",
     "tier": 3,
     "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.14.773710",
+    "title": "A network of transposable elements regulates the inflammatory response in human sepsis",
+    "sent_at": "2026-12-20T14:23:18.915691Z",
+    "tier": 3,
+    "kind": "preprint"
   }
 ]
