@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.1093/nar/gkag1240",
-    "title": "HP1 dimerization drives the condensation and segregation of H3K9me-marked chromatin.",
-    "sent_at": "2026-12-04T17:01:31.148928Z",
-    "tier": 2,
-    "kind": "journal"
-  },
-  {
-    "doi": "10.64898/2026.12.03.770939",
-    "title": "Znf683 links innate-like T cell differentiation to immune surveillance against liver metastasis",
-    "sent_at": "2026-12-04T21:12:31.147020Z",
-    "tier": 3,
-    "kind": "preprint"
-  },
-  {
     "doi": "10.1016/j.molcel.2026.11.002",
     "title": "CDK9-catalyzed phosphorylation of METTL3 promotes RNA polymerase II pause release and drives tumorigenesis.",
     "sent_at": "2026-12-04T21:12:31.147020Z",
@@ -557,6 +543,20 @@
     "title": "YAP1-2α-TAZ heterodimerization promotes BRD4-associated LLPS-like assembly at candidate super enhancers and cancer cell malignancy.",
     "sent_at": "2026-12-20T07:56:23.705430Z",
     "tier": 2,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.18.775248",
+    "title": "Actin binding controls recruitment of MRTF-A to DNA by its partner transcription factor SRF",
+    "sent_at": "2026-12-20T12:46:26.709521Z",
+    "tier": 2,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.3389/fnagi.2026.1998676",
+    "title": "Amyloid-β induced APOE KAP1 associated heterochromatin remodeling in monocytes associates with human endogenous retrovirus dysregulation in Alzheimer's disease.",
+    "sent_at": "2026-12-20T12:46:26.709521Z",
+    "tier": 3,
     "kind": "journal"
   }
 ]
