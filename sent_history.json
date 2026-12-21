@@ -1,12 +1,5 @@
 [
   {
-    "doi": "10.1126/sciadv.aef2120",
-    "title": "Insight into mechanism and vulnerability from structure of endogenous human noncanonical BAF bound to nucleosome.",
-    "sent_at": "2026-12-05T20:27:29.836153Z",
-    "tier": 2,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.12.03.769964",
     "title": "Naïve-to-primed human pluripotent conversion captures the dynamics of large tandem array repression in development and disease",
     "sent_at": "2026-12-06T03:12:28.207534Z",
@@ -557,6 +550,13 @@
     "title": "ASFV early infection dynamically remodels host chromatin architecture to evade immune responses.",
     "sent_at": "2026-12-21T14:56:57.890390Z",
     "tier": 1,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.1073/pnas.2601367123",
+    "title": "A model of transcriptional bursting dynamics based on coupling between chromatin and enhancer states.",
+    "sent_at": "2026-12-21T22:57:56.369494Z",
+    "tier": 2,
     "kind": "journal"
   }
 ]
