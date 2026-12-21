@@ -1,12 +1,5 @@
 [
   {
-    "doi": "10.1038/s41559-026-03240-w",
-    "title": "Diversity and evolution of three-dimensional genome organization across the tree of life.",
-    "sent_at": "2026-12-05T13:42:04.530878Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
     "doi": "10.1126/sciadv.aef2120",
     "title": "Insight into mechanism and vulnerability from structure of endogenous human noncanonical BAF bound to nucleosome.",
     "sent_at": "2026-12-05T20:27:29.836153Z",
@@ -558,5 +551,12 @@
     "sent_at": "2026-12-21T05:19:13.761202Z",
     "tier": 3,
     "kind": "preprint"
+  },
+  {
+    "doi": "10.1007/s00018-026-06467-9",
+    "title": "ASFV early infection dynamically remodels host chromatin architecture to evade immune responses.",
+    "sent_at": "2026-12-21T14:56:57.890390Z",
+    "tier": 1,
+    "kind": "journal"
   }
 ]
