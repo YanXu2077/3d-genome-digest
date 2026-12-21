@@ -1,12 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.05.27.728299",
-    "title": "Nuclear confinement from matrix stiffness drives epigenomic reprogramming of gingival fibroblasts.",
-    "sent_at": "2026-12-05T13:42:04.530878Z",
-    "tier": 2,
-    "kind": "preprint"
-  },
-  {
     "doi": "10.1038/s41559-026-03240-w",
     "title": "Diversity and evolution of three-dimensional genome organization across the tree of life.",
     "sent_at": "2026-12-05T13:42:04.530878Z",
@@ -558,5 +551,12 @@
     "sent_at": "2026-12-20T23:46:29.319784Z",
     "tier": 3,
     "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.18.774012",
+    "title": "Dispersed transcription initiation occurs within individual promoters",
+    "sent_at": "2026-12-21T05:19:13.761202Z",
+    "tier": 3,
+    "kind": "preprint"
   }
 ]
