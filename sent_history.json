@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.12.03.769964",
-    "title": "Naïve-to-primed human pluripotent conversion captures the dynamics of large tandem array repression in development and disease",
-    "sent_at": "2026-12-06T03:12:28.207534Z",
-    "tier": 3,
-    "kind": "preprint"
-  },
-  {
-    "doi": "10.1016/j.bpj.2026.12.003",
-    "title": "H3S10 Phosphorylation Decouples Heterochromatin Protein 1 (HP1) Recognition of K9-Methylated Histone H3 Under Force.",
-    "sent_at": "2026-12-06T03:12:28.207534Z",
-    "tier": 3,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.12.04.771432",
     "title": "Synthetic dissection identifies sequence and architecture dependencies of a regulatory landscape across evolution",
     "sent_at": "2026-12-06T13:19:06.896379Z",
@@ -556,6 +542,20 @@
     "doi": "10.1073/pnas.2601367123",
     "title": "A model of transcriptional bursting dynamics based on coupling between chromatin and enhancer states.",
     "sent_at": "2026-12-21T22:57:56.369494Z",
+    "tier": 2,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.18.775362",
+    "title": "Train-C: multiplexed and combinatorial profiling of transcription factor-associated chromatin contacts",
+    "sent_at": "2026-12-22T06:36:09.535348Z",
+    "tier": 1,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1101/gr.282639.126",
+    "title": "The human transcription factor occupancy landscape viewed using high-resolution in situ base-conversion strand-specific single-molecule chromatin accessibility mapping.",
+    "sent_at": "2026-12-22T06:36:09.535348Z",
     "tier": 2,
     "kind": "journal"
   }
