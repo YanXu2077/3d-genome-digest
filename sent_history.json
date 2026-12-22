@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.12.04.771360",
-    "title": "Role of Kdm6a in the regulation of adult cardiomyocyte function and transcriptional landscape",
-    "sent_at": "2026-12-06T21:50:49.079095Z",
-    "tier": 3,
-    "kind": "preprint"
-  },
-  {
-    "doi": "10.1038/s41467-026-80070-1",
-    "title": "DNA residence time sets an upper size limit for Wadjet plasmid restriction.",
-    "sent_at": "2026-12-06T21:50:49.079095Z",
-    "tier": 2,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.12.06.771626",
     "title": "Enhancer synteny confers phenotypic robustness during mammalian development",
     "sent_at": "2026-12-07T15:05:13.327618Z",
@@ -556,6 +542,20 @@
     "doi": "10.1093/hropen/hoag110",
     "title": "Biop-C: a low-input chromatin conformation capture assay enables genome-wide detection of balanced and unbalanced rearrangements in preimplantation human embryos.",
     "sent_at": "2026-12-22T15:50:33.714786Z",
+    "tier": 1,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.16.774602",
+    "title": "Coordinated expression of neighbouring genes is favoured over enhancer retargeting during B-cell differentiation",
+    "sent_at": "2026-12-22T21:26:59.216812Z",
+    "tier": 1,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1093/nar/gkag1385",
+    "title": "PEhub reveals the hierarchical organization of multi-way enhancer hubs in the human brain.",
+    "sent_at": "2026-12-22T21:26:59.216812Z",
     "tier": 1,
     "kind": "journal"
   }
