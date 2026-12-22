@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.12.04.771432",
-    "title": "Synthetic dissection identifies sequence and architecture dependencies of a regulatory landscape across evolution",
-    "sent_at": "2026-12-06T13:19:06.896379Z",
-    "tier": 3,
-    "kind": "preprint"
-  },
-  {
-    "doi": "10.1093/bib/bbag667",
-    "title": "A systematic benchmark of Hi-C enhancement deep learning models reveals discordance between contact-map similarity and 3D genome feature recovery.",
-    "sent_at": "2026-12-06T13:19:06.896379Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.12.04.771360",
     "title": "Role of Kdm6a in the regulation of adult cardiomyocyte function and transcriptional landscape",
     "sent_at": "2026-12-06T21:50:49.079095Z",
@@ -557,6 +543,20 @@
     "title": "The human transcription factor occupancy landscape viewed using high-resolution in situ base-conversion strand-specific single-molecule chromatin accessibility mapping.",
     "sent_at": "2026-12-22T06:36:09.535348Z",
     "tier": 2,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.18.775202",
+    "title": "SEAReg decodes multi-scale chromatin regulation from spatial epigenomics data across diverse tissues, modalities and developmental stages",
+    "sent_at": "2026-12-22T15:50:33.714786Z",
+    "tier": 3,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1093/hropen/hoag110",
+    "title": "Biop-C: a low-input chromatin conformation capture assay enables genome-wide detection of balanced and unbalanced rearrangements in preimplantation human embryos.",
+    "sent_at": "2026-12-22T15:50:33.714786Z",
+    "tier": 1,
     "kind": "journal"
   }
 ]
