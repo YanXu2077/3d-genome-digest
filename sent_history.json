@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.12.06.771626",
-    "title": "Enhancer synteny confers phenotypic robustness during mammalian development",
-    "sent_at": "2026-12-07T15:05:13.327618Z",
-    "tier": 1,
-    "kind": "preprint"
-  },
-  {
-    "doi": "10.1134/S0006297926601577",
-    "title": "Mechanisms that Change the Position of Genes in the Interphase Nucleus.",
-    "sent_at": "2026-12-07T15:05:13.327618Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.12.05.770534",
     "title": "Joint single-cell profiling of DNA methylation, chromatin accessibility, and 3D genome architecture reveals pervasive and context-dependent epigenetic concordance across long-range contacts",
     "sent_at": "2026-12-08T05:00:55.135529Z",
@@ -556,6 +542,20 @@
     "doi": "10.1093/nar/gkag1385",
     "title": "PEhub reveals the hierarchical organization of multi-way enhancer hubs in the human brain.",
     "sent_at": "2026-12-22T21:26:59.216812Z",
+    "tier": 1,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.16.774452",
+    "title": "PeakSig: a web server for genomic interval enrichment and locus-level regulatory annotation",
+    "sent_at": "2026-12-23T02:10:20.769457Z",
+    "tier": 3,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1109/TCBBIO.2026.3766314",
+    "title": "InferC: Inferring Chromatin Architecture and Developmental Potential using Single-cell Chromatin Accessibility.",
+    "sent_at": "2026-12-23T02:10:20.769457Z",
     "tier": 1,
     "kind": "journal"
   }
