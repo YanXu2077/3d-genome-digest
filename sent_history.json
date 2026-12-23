@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.1016/j.mocell.2026.100421",
-    "title": "Architecture, Motor Function, and Regulation of the Smc5/6 Complex.",
-    "sent_at": "2026-12-08T05:00:55.135529Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
-    "doi": "10.64898/2026.12.04.771499",
-    "title": "Fine-scale 3D genome rewiring and quantitative enhancer dependence in mouse germline development",
-    "sent_at": "2026-12-08T18:11:24.091091Z",
-    "tier": 1,
-    "kind": "preprint"
-  },
-  {
     "doi": "10.1016/j.molcel.2026.11.020",
     "title": "Biomolecular condensates compartmentalize calcium signaling via the enrichment of calcium ions.",
     "sent_at": "2026-12-08T18:11:24.091091Z",
@@ -557,6 +543,20 @@
     "title": "The CTCF paralog CTCFL/BORIS relaxes CTCF-mediated 3D genome organization and contributes to transcriptional reprogramming in ovarian cancer.",
     "sent_at": "2026-12-23T11:22:48.675820Z",
     "tier": 1,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.21.775705",
+    "title": "Bimodularity of M18BP1/Knl2 enables evolutionary uncoupling of centromere inheritance and chromosome condensation",
+    "sent_at": "2026-12-23T18:58:56.785419Z",
+    "tier": 1,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.7554/eLife.111922",
+    "title": "Preferential formation of NUP98::KDM5A condensates at specific H3K4me3-rich loci drives leukemogenic gene expression.",
+    "sent_at": "2026-12-23T18:58:56.785419Z",
+    "tier": 2,
     "kind": "journal"
   }
 ]
