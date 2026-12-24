@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.12.06.771727",
-    "title": "Benchmarking DNA sequence models on molecular features underlying enhancer-promoter communication",
-    "sent_at": "2026-12-10T10:23:20.973248Z",
-    "tier": 2,
-    "kind": "preprint"
-  },
-  {
-    "doi": "10.1126/sciadv.aeh2302",
-    "title": "HOXA9 reinforces chromatin boundary insulation to maintain leukemia-associated genome architecture.",
-    "sent_at": "2026-12-10T10:23:20.973248Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.12.09.772735",
     "title": "Dynamic Transcriptional Hubs Relay Distal Enhancer Activity to Gene Bursting in Live Cells",
     "sent_at": "2026-12-11T05:51:15.281258Z",
@@ -556,6 +542,20 @@
     "doi": "10.1038/s41467-026-79737-6",
     "title": "Minute-scale coupling of chromatin marks and transcriptional bursts.",
     "sent_at": "2026-12-24T17:12:55.714129Z",
+    "tier": 2,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.22.776024",
+    "title": "A Specific and Quantitative Fluorogenic Tag-Probe System for Live-Cell Imaging of R-loop Dynamics",
+    "sent_at": "2026-12-24T22:49:26.193951Z",
+    "tier": 3,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1042/BST20260776",
+    "title": "The role of RNA polymerase II promoter-proximal pausing in transcriptional regulation: a mechanistic and evolutionary perspective.",
+    "sent_at": "2026-12-24T22:49:26.193951Z",
     "tier": 2,
     "kind": "journal"
   }
