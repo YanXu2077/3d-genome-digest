@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.12.06.771686",
-    "title": "ARID1A loss reshapes nucleosome occupancy to redistribute TOP2A and modulate etoposide sensitivity",
-    "sent_at": "2026-12-09T20:41:35.571785Z",
-    "tier": 2,
-    "kind": "preprint"
-  },
-  {
-    "doi": "10.1038/s41594-026-01927-z",
-    "title": "Systirin mediates meiotic sister chromatid cohesion.",
-    "sent_at": "2026-12-09T20:41:35.571785Z",
-    "tier": 2,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.12.06.771727",
     "title": "Benchmarking DNA sequence models on molecular features underlying enhancer-promoter communication",
     "sent_at": "2026-12-10T10:23:20.973248Z",
@@ -557,6 +543,20 @@
     "title": "Comparative evaluation of genomic footprinting algorithms for predicting transcription factor binding sites in single-cell data.",
     "sent_at": "2026-12-24T08:43:25.006533Z",
     "tier": 3,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.22.776138",
+    "title": "Cyclin D1-driven transcriptional and chromatin remodeling defines a high-risk subgroup of t(11;14) multiple myeloma",
+    "sent_at": "2026-12-24T17:12:55.714129Z",
+    "tier": 3,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1038/s41467-026-79737-6",
+    "title": "Minute-scale coupling of chromatin marks and transcriptional bursts.",
+    "sent_at": "2026-12-24T17:12:55.714129Z",
+    "tier": 2,
     "kind": "journal"
   }
 ]
