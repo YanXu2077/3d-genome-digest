@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.1016/j.molcel.2026.11.020",
-    "title": "Biomolecular condensates compartmentalize calcium signaling via the enrichment of calcium ions.",
-    "sent_at": "2026-12-08T18:11:24.091091Z",
-    "tier": 2,
-    "kind": "journal"
-  },
-  {
-    "doi": "10.64898/2026.12.04.771483",
-    "title": "High-resolution prediction and in silico mutagenesis of 3D genome structure in unseen cell types",
-    "sent_at": "2026-12-09T04:45:49.552837Z",
-    "tier": 1,
-    "kind": "preprint"
-  },
-  {
     "doi": "10.1242/dev.205965",
     "title": "Tissue-specific chromatin accessibility and co-factor availability together define ASCL1-dependent neural reprogrammability across germ layers during embryogenesis.",
     "sent_at": "2026-12-09T04:45:49.552837Z",
@@ -557,6 +543,20 @@
     "title": "Preferential formation of NUP98::KDM5A condensates at specific H3K4me3-rich loci drives leukemogenic gene expression.",
     "sent_at": "2026-12-23T18:58:56.785419Z",
     "tier": 2,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.15.774365",
+    "title": "DNA Secondary Structure as a Determinant of Protein--DNA Co-Condensate Material Properties",
+    "sent_at": "2026-12-24T00:12:49.462654Z",
+    "tier": 2,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1093/nar/gkag1402",
+    "title": "Dissociation of RNase H1 from heterochromatin promotes NuRD complex recruitment and DNA damage repair.",
+    "sent_at": "2026-12-24T00:12:49.462654Z",
+    "tier": 3,
     "kind": "journal"
   }
 ]
