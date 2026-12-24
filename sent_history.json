@@ -1,12 +1,5 @@
 [
   {
-    "doi": "10.1242/dev.205965",
-    "title": "Tissue-specific chromatin accessibility and co-factor availability together define ASCL1-dependent neural reprogrammability across germ layers during embryogenesis.",
-    "sent_at": "2026-12-09T04:45:49.552837Z",
-    "tier": 3,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.12.06.771686",
     "title": "ARID1A loss reshapes nucleosome occupancy to redistribute TOP2A and modulate etoposide sensitivity",
     "sent_at": "2026-12-09T20:41:35.571785Z",
@@ -556,6 +549,13 @@
     "doi": "10.1093/nar/gkag1402",
     "title": "Dissociation of RNase H1 from heterochromatin promotes NuRD complex recruitment and DNA damage repair.",
     "sent_at": "2026-12-24T00:12:49.462654Z",
+    "tier": 3,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.1016/j.cels.2026.101814",
+    "title": "Comparative evaluation of genomic footprinting algorithms for predicting transcription factor binding sites in single-cell data.",
+    "sent_at": "2026-12-24T08:43:25.006533Z",
     "tier": 3,
     "kind": "journal"
   }
