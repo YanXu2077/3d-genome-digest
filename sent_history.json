@@ -1,12 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.12.09.772735",
-    "title": "Dynamic Transcriptional Hubs Relay Distal Enhancer Activity to Gene Bursting in Live Cells",
-    "sent_at": "2026-12-11T05:51:15.281258Z",
-    "tier": 2,
-    "kind": "preprint"
-  },
-  {
     "doi": "10.1016/j.tibs.2026.11.003",
     "title": "Molecular chaperoning of biomolecular condensation by karyopherin-βs.",
     "sent_at": "2026-12-11T05:51:15.281258Z",
@@ -557,6 +550,13 @@
     "title": "The role of RNA polymerase II promoter-proximal pausing in transcriptional regulation: a mechanistic and evolutionary perspective.",
     "sent_at": "2026-12-24T22:49:26.193951Z",
     "tier": 2,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.1038/s43586-026-00491-6",
+    "title": "Enzyme-tethering for in situ epigenomics.",
+    "sent_at": "2026-12-25T05:47:14.933620Z",
+    "tier": 3,
     "kind": "journal"
   }
 ]
