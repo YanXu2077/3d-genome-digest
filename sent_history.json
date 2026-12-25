@@ -1,12 +1,5 @@
 [
   {
-    "doi": "10.34133/cancomm.0078",
-    "title": "High-Risk HPV Integration Reprograms Cis-Regulatory Architecture through HPV-Specific Stripe Transcription Factors.",
-    "sent_at": "2026-12-11T23:21:56.952896Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.12.07.771990",
     "title": "Mechanistic evidence of nucleosome engagement in fusion-positive rhabdomyosarcoma",
     "sent_at": "2026-12-12T14:44:58.642422Z",
@@ -557,6 +550,13 @@
     "title": "Protocol for high-resolution genome-wide mapping of protein-DNA interactions in context with nucleosomes using ChIP-exo v6.",
     "sent_at": "2026-12-25T15:56:03.027125Z",
     "tier": 3,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.1021/acs.jpcb.6c07311",
+    "title": "Dynamic Rearrangement of Residue-Nucleotide Contacts and Nonspecific Hydrogen Bonding in the Fuzzy FUS RGG1-U5 RNA Complex.",
+    "sent_at": "2026-12-25T19:45:25.439665Z",
+    "tier": 2,
     "kind": "journal"
   }
 ]
