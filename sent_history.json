@@ -1,12 +1,5 @@
 [
   {
-    "doi": "10.1016/j.tibs.2026.11.003",
-    "title": "Molecular chaperoning of biomolecular condensation by karyopherin-βs.",
-    "sent_at": "2026-12-11T05:51:15.281258Z",
-    "tier": 2,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.12.10.772896",
     "title": "Systematic enhancer relocation reveals the impact of genomic context on regulatory activity",
     "sent_at": "2026-12-11T23:21:56.952896Z",
@@ -557,6 +550,13 @@
     "title": "Enzyme-tethering for in situ epigenomics.",
     "sent_at": "2026-12-25T05:47:14.933620Z",
     "tier": 3,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.09.772735",
+    "title": "Dynamic Transcriptional Hubs Relay Distal Enhancer Activity to Gene Bursting in Live Cells.",
+    "sent_at": "2026-12-25T13:33:22.883798Z",
+    "tier": 2,
     "kind": "journal"
   }
 ]
