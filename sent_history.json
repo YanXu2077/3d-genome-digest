@@ -1,12 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.12.10.772896",
-    "title": "Systematic enhancer relocation reveals the impact of genomic context on regulatory activity",
-    "sent_at": "2026-12-11T23:21:56.952896Z",
-    "tier": 1,
-    "kind": "preprint"
-  },
-  {
     "doi": "10.34133/cancomm.0078",
     "title": "High-Risk HPV Integration Reprograms Cis-Regulatory Architecture through HPV-Specific Stripe Transcription Factors.",
     "sent_at": "2026-12-11T23:21:56.952896Z",
@@ -557,6 +550,13 @@
     "title": "Dynamic Transcriptional Hubs Relay Distal Enhancer Activity to Gene Bursting in Live Cells.",
     "sent_at": "2026-12-25T13:33:22.883798Z",
     "tier": 2,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.1016/j.xpro.2026.105072",
+    "title": "Protocol for high-resolution genome-wide mapping of protein-DNA interactions in context with nucleosomes using ChIP-exo v6.",
+    "sent_at": "2026-12-25T15:56:03.027125Z",
+    "tier": 3,
     "kind": "journal"
   }
 ]
