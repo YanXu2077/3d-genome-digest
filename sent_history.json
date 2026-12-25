@@ -1,12 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.12.07.771990",
-    "title": "Mechanistic evidence of nucleosome engagement in fusion-positive rhabdomyosarcoma",
-    "sent_at": "2026-12-12T14:44:58.642422Z",
-    "tier": 2,
-    "kind": "preprint"
-  },
-  {
     "doi": "10.1126/sciadv.aei0720",
     "title": "Transcription termination safeguards quiescent chromatin for faithful cell-cycle reentry.",
     "sent_at": "2026-12-12T14:44:58.642422Z",
@@ -557,6 +550,13 @@
     "title": "Dynamic Rearrangement of Residue-Nucleotide Contacts and Nonspecific Hydrogen Bonding in the Fuzzy FUS RGG1-U5 RNA Complex.",
     "sent_at": "2026-12-25T19:45:25.439665Z",
     "tier": 2,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.3390/epigenomes10040076",
+    "title": "Mechanism Triage for Noncoding Variants: Integrating Sequence-to-Function Prediction with Epigenomic Context.",
+    "sent_at": "2026-12-25T21:28:00.084015Z",
+    "tier": 3,
     "kind": "journal"
   }
 ]
