@@ -1,12 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.12.11.773309",
-    "title": "Closed, open, and missed: contact transitivity reveals chromatin geometry and recovery efficiency in single-cell Hi-C",
-    "sent_at": "2026-12-15T07:54:09.932126Z",
-    "tier": 1,
-    "kind": "preprint"
-  },
-  {
     "doi": "10.1101/gr.281944.126",
     "title": "Polymorphic 3D genome architecture mediated by transposable elements in Drosophila.",
     "sent_at": "2026-12-15T07:54:09.932126Z",
@@ -556,6 +549,13 @@
     "doi": "10.1016/j.bbagrm.2026.195206",
     "title": "Developmental trajectory of epigenetic targeted drugs: A review.",
     "sent_at": "2026-12-26T18:47:17.260623Z",
+    "tier": 3,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.1021/acs.jafc.6c09574",
+    "title": "Integrated Transcriptome and Chromatin Accessibility Analyses Reveal GmALS3-Mediated Aluminum Detoxification in Soybean Roots.",
+    "sent_at": "2026-12-26T23:34:50.420306Z",
     "tier": 3,
     "kind": "journal"
   }
