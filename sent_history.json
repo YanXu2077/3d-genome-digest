@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.12.10.772937",
-    "title": "Enhancer network remodeling sustains developmental transcriptional programs and reveals a CDK7 vulnerability in therapy resistant medulloblastoma.",
-    "sent_at": "2026-12-13T22:11:19.094066Z",
-    "tier": 1,
-    "kind": "preprint"
-  },
-  {
-    "doi": "10.1093/bioadv/vbag338",
-    "title": "scHiCGNN: per-chromosome graph attention for single-cell Hi-C clustering.",
-    "sent_at": "2026-12-13T22:11:19.094066Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.12.10.772900",
     "title": "STAG2-cohesin maintains enhancer coherence",
     "sent_at": "2026-12-13T23:50:35.908785Z",
@@ -556,6 +542,20 @@
     "doi": "10.1093/jb/mvag110",
     "title": "Chromatin dynamics in futile DNA mismatch repair.",
     "sent_at": "2026-12-26T02:30:38.509078Z",
+    "tier": 3,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.21.775776",
+    "title": "Strand-specific Cas13 knockdown reveals regulatory roles of enhancer RNA transcripts in zebrafish development",
+    "sent_at": "2026-12-26T05:40:51.336729Z",
+    "tier": 2,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1080/17501911.2026.2783088",
+    "title": "SPIN1 in cancer: molecular functions, regulatory mechanisms and therapeutic perspectives.",
+    "sent_at": "2026-12-26T05:40:51.336729Z",
     "tier": 3,
     "kind": "journal"
   }
