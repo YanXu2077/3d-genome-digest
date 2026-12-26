@@ -1,12 +1,5 @@
 [
   {
-    "doi": "10.3390/cancers18233914",
-    "title": "Molecular Mechanisms of Three-Dimensional Genome Architecture and Its Implications for Cancer.",
-    "sent_at": "2026-12-13T06:24:27.996743Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.12.10.772937",
     "title": "Enhancer network remodeling sustains developmental transcriptional programs and reveals a CDK7 vulnerability in therapy resistant medulloblastoma.",
     "sent_at": "2026-12-13T22:11:19.094066Z",
@@ -556,6 +549,13 @@
     "doi": "10.64898/2026.12.10.773013",
     "title": "Adaptive Resistance to EGFR Inhibition Reveals a SMARCA4 Dependency in Glioblastoma.",
     "sent_at": "2026-12-25T23:54:33.014398Z",
+    "tier": 3,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.1093/jb/mvag110",
+    "title": "Chromatin dynamics in futile DNA mismatch repair.",
+    "sent_at": "2026-12-26T02:30:38.509078Z",
     "tier": 3,
     "kind": "journal"
   }
