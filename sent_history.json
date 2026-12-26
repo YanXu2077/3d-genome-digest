@@ -1,12 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.12.07.771900",
-    "title": "ChronoRegNet links cellular circadian phase to continuous regulatory dynamics in single-cell multiomics",
-    "sent_at": "2026-12-14T13:56:42.720436Z",
-    "tier": 3,
-    "kind": "preprint"
-  },
-  {
     "doi": "10.1038/s41467-026-80297-y",
     "title": "Single-platform nanopore sequencing enables diploid telomere-to-telomere genome assembly and haplotype-resolved 3D chromatin maps.",
     "sent_at": "2026-12-14T13:56:42.720436Z",
@@ -556,6 +549,13 @@
     "doi": "10.12122/j.issn.1673-4254.2026.12.05",
     "title": "[The Warburg/H3K18la/NFATc4 axis mediates diabetic myocardial hypertrophy in mice].",
     "sent_at": "2026-12-26T08:55:33.761550Z",
+    "tier": 3,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.13345/j.cjb.260277",
+    "title": "[Functional analysis of CRISPR/Cas9-mediated gse1 knockout in zebrafish during cardiac development].",
+    "sent_at": "2026-12-26T12:51:26.841141Z",
     "tier": 3,
     "kind": "journal"
   }
