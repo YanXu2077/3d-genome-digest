@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.12.10.772900",
-    "title": "STAG2-cohesin maintains enhancer coherence",
-    "sent_at": "2026-12-13T23:50:35.908785Z",
-    "tier": 1,
-    "kind": "preprint"
-  },
-  {
-    "doi": "10.3390/ijms272310580",
-    "title": "Multi-Omic Analysis Prioritizes an R-Loop-Associated Gene Program with Prominent Microglial Signals in Focal Cerebral Ischemia-Reperfusion Injury.",
-    "sent_at": "2026-12-13T23:50:35.908785Z",
-    "tier": 3,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.12.07.771900",
     "title": "ChronoRegNet links cellular circadian phase to continuous regulatory dynamics in single-cell multiomics",
     "sent_at": "2026-12-14T13:56:42.720436Z",
@@ -556,6 +542,20 @@
     "doi": "10.1080/17501911.2026.2783088",
     "title": "SPIN1 in cancer: molecular functions, regulatory mechanisms and therapeutic perspectives.",
     "sent_at": "2026-12-26T05:40:51.336729Z",
+    "tier": 3,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.24.776605",
+    "title": "Progesterone receptor expression drives transcriptional maturation of hiPSC-derived cardiac models",
+    "sent_at": "2026-12-26T08:55:33.761550Z",
+    "tier": 3,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.12122/j.issn.1673-4254.2026.12.05",
+    "title": "[The Warburg/H3K18la/NFATc4 axis mediates diabetic myocardial hypertrophy in mice].",
+    "sent_at": "2026-12-26T08:55:33.761550Z",
     "tier": 3,
     "kind": "journal"
   }
