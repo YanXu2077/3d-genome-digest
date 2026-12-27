@@ -1,12 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.12.13.773423",
-    "title": "Multiomic profiling of ReNcell VM differentiation reveals regulatory genome remodeling and prioritizes candidate effector genes for neuropsychiatric and behavioral traits",
-    "sent_at": "2026-12-16T03:56:28.645420Z",
-    "tier": 1,
-    "kind": "preprint"
-  },
-  {
     "doi": "10.1002/bies.70215",
     "title": "How Does Chromatin Architecture Protect DNA From Breaking Under Mechanical Stress?",
     "sent_at": "2026-12-16T03:56:28.645420Z",
@@ -556,6 +549,13 @@
     "doi": "10.1016/j.gene.2026.150555",
     "title": "Developmentally timed regulation of noggin transcription by β-catenin and Groucho co-regulators during Xenopus gastrulation.",
     "sent_at": "2026-12-27T13:01:52.558692Z",
+    "tier": 3,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.1002/jcb.70149",
+    "title": "LYAR Controls Epigenetic Chromatin State to Repress Gene Expression via Redundant N-Terminal Zinc Finger Domains.",
+    "sent_at": "2026-12-27T23:43:38.900946Z",
     "tier": 3,
     "kind": "journal"
   }
