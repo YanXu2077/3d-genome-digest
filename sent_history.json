@@ -1,12 +1,5 @@
 [
   {
-    "doi": "10.1101/gr.281944.126",
-    "title": "Polymorphic 3D genome architecture mediated by transposable elements in Drosophila.",
-    "sent_at": "2026-12-15T07:54:09.932126Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.12.11.773467",
     "title": "fourCprimeR automates 4C-seq primer and restriction enzyme pair design for efficient multi-viewpoint experiments",
     "sent_at": "2026-12-15T11:28:09.082360Z",
@@ -557,6 +550,13 @@
     "title": "Integrated Transcriptome and Chromatin Accessibility Analyses Reveal GmALS3-Mediated Aluminum Detoxification in Soybean Roots.",
     "sent_at": "2026-12-26T23:34:50.420306Z",
     "tier": 3,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.1016/j.pbiomolbio.2026.101978",
+    "title": "Nuclear Nanoreactors: Can Biomolecular Condensates Shape Metabolic Control of the Epigenome.",
+    "sent_at": "2026-12-27T05:30:31.742014Z",
+    "tier": 2,
     "kind": "journal"
   }
 ]
