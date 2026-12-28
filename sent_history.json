@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.12.15.774289",
-    "title": "Changes in transcription factor binding cannot explain the high context-specificity of regulated targets",
-    "sent_at": "2026-12-16T15:39:24.220532Z",
-    "tier": 2,
-    "kind": "preprint"
-  },
-  {
-    "doi": "10.1093/bioinformatics/btag939",
-    "title": "A Gibbs Sampler for Detecting Significant Chromatin Interactions from ChIA-PET data.",
-    "sent_at": "2026-12-16T15:39:24.220532Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.12.14.771029",
     "title": "Three-dimensional single-molecule tracking in living cells with isotropic precision of 15 nm",
     "sent_at": "2026-12-16T17:08:42.061303Z",
@@ -556,6 +542,20 @@
     "doi": "10.1002/gcc.70209",
     "title": "Enhancer-Gene Coupling Across 1394 Patients With Acute Myeloid Leukemia Complements Perturbation-Trained Maps.",
     "sent_at": "2026-12-28T16:24:02.284315Z",
+    "tier": 3,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.27.777038",
+    "title": "Spatial organisation of contact heterogeneity shapes collective scaling in chromosome contact networks",
+    "sent_at": "2026-12-28T19:19:55.796553Z",
+    "tier": 1,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1021/acs.biochem.6c00759",
+    "title": "Nucleosome Stability: Measurement, Determinants, and the Barrier to Transcription.",
+    "sent_at": "2026-12-28T19:19:55.796553Z",
     "tier": 3,
     "kind": "journal"
   }
