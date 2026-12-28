@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.12.12.773537",
-    "title": "Decoding B-Cell Malignancy Susceptibility Through Integrative 3D Epigenomics",
-    "sent_at": "2026-12-16T05:56:04.759664Z",
-    "tier": 1,
-    "kind": "preprint"
-  },
-  {
-    "doi": "10.1016/j.celrep.2026.118468",
-    "title": "Lamins and lineage-relevant transcriptional machinery coordinate gene expression in lineage development.",
-    "sent_at": "2026-12-16T05:56:04.759664Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.12.15.774289",
     "title": "Changes in transcription factor binding cannot explain the high context-specificity of regulated targets",
     "sent_at": "2026-12-16T15:39:24.220532Z",
@@ -558,5 +544,19 @@
     "sent_at": "2026-12-28T06:01:58.545050Z",
     "tier": 3,
     "kind": "preprint"
+  },
+  {
+    "doi": "10.64898/2026.12.22.776110",
+    "title": "Binding to homotypic motif clusters and differential chromatin remodeling diversifies the activity of posterior HOX transcription factors",
+    "sent_at": "2026-12-28T16:24:02.284315Z",
+    "tier": 2,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1002/gcc.70209",
+    "title": "Enhancer-Gene Coupling Across 1394 Patients With Acute Myeloid Leukemia Complements Perturbation-Trained Maps.",
+    "sent_at": "2026-12-28T16:24:02.284315Z",
+    "tier": 3,
+    "kind": "journal"
   }
 ]
