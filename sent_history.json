@@ -1,12 +1,5 @@
 [
   {
-    "doi": "10.1002/bies.70215",
-    "title": "How Does Chromatin Architecture Protect DNA From Breaking Under Mechanical Stress?",
-    "sent_at": "2026-12-16T03:56:28.645420Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.12.12.773537",
     "title": "Decoding B-Cell Malignancy Susceptibility Through Integrative 3D Epigenomics",
     "sent_at": "2026-12-16T05:56:04.759664Z",
@@ -558,5 +551,12 @@
     "sent_at": "2026-12-27T23:43:38.900946Z",
     "tier": 3,
     "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.17.773522",
+    "title": "Functional mapping of noncoding regulatory variants prioritizes candidate genes associated with chronic obstructive pulmonary disease",
+    "sent_at": "2026-12-28T06:01:58.545050Z",
+    "tier": 3,
+    "kind": "preprint"
   }
 ]
