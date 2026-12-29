@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.12.15.774316",
-    "title": "The BAF chromatin remodeler pioneers steroid-induced enhancers in Drosophila",
-    "sent_at": "2026-12-17T23:40:25.428600Z",
-    "tier": 3,
-    "kind": "preprint"
-  },
-  {
-    "doi": "10.1093/bioadv/vbag347",
-    "title": "How read mapping shapes Hi-C loop and TAD detection: a comparative evaluation of BWA and Bowtie2 strategies.",
-    "sent_at": "2026-12-17T23:40:25.428600Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.12.16.774517",
     "title": "Single-molecule visualization of transcription-replication conflicts reveals multiple orientation-dependent stalling and recovery pathways",
     "sent_at": "2026-12-18T05:11:30.662155Z",
@@ -557,6 +543,20 @@
     "title": "Transvection dynamics resolve proximity requirements for enhancer-promoter communication.",
     "sent_at": "2026-12-29T21:28:16.136004Z",
     "tier": 2,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.17.774990",
+    "title": "FISHi-C: A Unified Foundation model for Cross-Modal Imputation and Enhancement through Integrated 3D Genomic Data",
+    "sent_at": "2026-12-29T23:28:35.635260Z",
+    "tier": 1,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1016/j.bneo.2026.100341",
+    "title": "Multihit STAG2 mutations define a high-risk subset of MDS and reveal convergent evolutionary targeting of cohesin.",
+    "sent_at": "2026-12-29T23:28:35.635260Z",
+    "tier": 3,
     "kind": "journal"
   }
 ]
