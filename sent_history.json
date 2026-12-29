@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.12.15.773462",
-    "title": "Structural Backbones of Higher-Order Chromatin Architecture",
-    "sent_at": "2026-12-17T05:43:02.007122Z",
-    "tier": 1,
-    "kind": "preprint"
-  },
-  {
-    "doi": "10.1007/s12539-026-00898-5",
-    "title": "MCinTAD: Identifying Nested Topologically Associating Domains from Multi-Way Chromatin Interaction Data via Hypergraph Representation and Deep Learning.",
-    "sent_at": "2026-12-17T05:43:02.007122Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.12.15.771227",
     "title": "A developmentally regulated TAD overrides intrinsic enhancer-promoter specificity in the Drosophila Hox complex",
     "sent_at": "2026-12-17T12:55:05.087474Z",
@@ -557,6 +543,20 @@
     "title": "Experimental approaches for studying transcription factor-DNA interactions: principles, applications, and limitations.",
     "sent_at": "2026-12-29T09:27:54.453100Z",
     "tier": 2,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.23.776256",
+    "title": "Functional Characterization of the Human and Mouse Genome",
+    "sent_at": "2026-12-29T12:57:39.942874Z",
+    "tier": 1,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1021/jacs.6c16185",
+    "title": "One-Step Chemoselective Strategy for Hydroxymethylcytosine Sequencing in DNA and RNA.",
+    "sent_at": "2026-12-29T12:57:39.942874Z",
+    "tier": 3,
     "kind": "journal"
   }
 ]
