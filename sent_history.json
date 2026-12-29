@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.12.15.771227",
-    "title": "A developmentally regulated TAD overrides intrinsic enhancer-promoter specificity in the Drosophila Hox complex",
-    "sent_at": "2026-12-17T12:55:05.087474Z",
-    "tier": 1,
-    "kind": "preprint"
-  },
-  {
-    "doi": "10.1038/s41586-026-11418-2",
-    "title": "Cohesion establishment by CTCF and MCM3.",
-    "sent_at": "2026-12-17T12:55:05.087474Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.12.14.774003",
     "title": "Histone H4 tail-DNA condensates show acetylation-dependent viscoelastic coupling to single DNA mechanics",
     "sent_at": "2026-12-17T19:01:29.632760Z",
@@ -557,6 +543,20 @@
     "title": "One-Step Chemoselective Strategy for Hydroxymethylcytosine Sequencing in DNA and RNA.",
     "sent_at": "2026-12-29T12:57:39.942874Z",
     "tier": 3,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.28.777212",
+    "title": "EagleC2 enables genome-wide detection of subkilobase structural variations from chromatin interaction data",
+    "sent_at": "2026-12-29T17:55:31.455076Z",
+    "tier": 1,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1101/gr.281939.126",
+    "title": "Transformer-based Hi-C upscaling reveals 3D genome structure at low-resolution sequencing.",
+    "sent_at": "2026-12-29T17:55:31.455076Z",
+    "tier": 1,
     "kind": "journal"
   }
 ]
