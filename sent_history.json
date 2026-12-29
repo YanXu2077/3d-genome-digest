@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.12.13.773664",
-    "title": "Linker histone H1.X Interacts with Non-Homologous End Joining and Promotes DNA Double Strand Break Repair",
-    "sent_at": "2026-12-16T23:17:54.603026Z",
-    "tier": 3,
-    "kind": "preprint"
-  },
-  {
-    "doi": "10.1021/jacs.6c18311",
-    "title": "NMR-Measured Per-Residue Electrostatic Potentials Reveal the Importance of Arginine-Lysine Balance on the Conformational Ensemble of Disordered Histone H3 Tails in Nucleosome Core Particles.",
-    "sent_at": "2026-12-16T23:17:54.603026Z",
-    "tier": 2,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.12.15.773462",
     "title": "Structural Backbones of Higher-Order Chromatin Architecture",
     "sent_at": "2026-12-17T05:43:02.007122Z",
@@ -556,6 +542,20 @@
     "doi": "10.21769/BioProtoc.5920",
     "title": "KAS-CUT&Tag for Single-Strand Epigenomics.",
     "sent_at": "2026-12-29T03:09:44.519182Z",
+    "tier": 2,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.17.774981",
+    "title": "The Separable Organization of Molecular Variation in the Brain",
+    "sent_at": "2026-12-29T09:27:54.453100Z",
+    "tier": 3,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.3389/fgene.2026.2010205",
+    "title": "Experimental approaches for studying transcription factor-DNA interactions: principles, applications, and limitations.",
+    "sent_at": "2026-12-29T09:27:54.453100Z",
     "tier": 2,
     "kind": "journal"
   }
