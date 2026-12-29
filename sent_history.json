@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.12.14.774003",
-    "title": "Histone H4 tail-DNA condensates show acetylation-dependent viscoelastic coupling to single DNA mechanics",
-    "sent_at": "2026-12-17T19:01:29.632760Z",
-    "tier": 2,
-    "kind": "preprint"
-  },
-  {
-    "doi": "10.1038/s41586-026-11416-4",
-    "title": "Mechanism of WAPL-driven cohesin release and regulation by cellular ligands.",
-    "sent_at": "2026-12-17T19:01:29.632760Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.12.15.774316",
     "title": "The BAF chromatin remodeler pioneers steroid-induced enhancers in Drosophila",
     "sent_at": "2026-12-17T23:40:25.428600Z",
@@ -557,6 +543,20 @@
     "title": "Transformer-based Hi-C upscaling reveals 3D genome structure at low-resolution sequencing.",
     "sent_at": "2026-12-29T17:55:31.455076Z",
     "tier": 1,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.23.776486",
+    "title": "Characterization of R loops and long-range chromatin loops at the FXN locus in an induced pluripotent stem cell model of Friedreich's Ataxia",
+    "sent_at": "2026-12-29T21:28:16.136004Z",
+    "tier": 1,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1016/j.molcel.2026.12.013",
+    "title": "Transvection dynamics resolve proximity requirements for enhancer-promoter communication.",
+    "sent_at": "2026-12-29T21:28:16.136004Z",
+    "tier": 2,
     "kind": "journal"
   }
 ]
