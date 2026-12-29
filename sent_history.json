@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.12.14.771029",
-    "title": "Three-dimensional single-molecule tracking in living cells with isotropic precision of 15 nm",
-    "sent_at": "2026-12-16T17:08:42.061303Z",
-    "tier": 2,
-    "kind": "preprint"
-  },
-  {
-    "doi": "10.1038/s41540-026-00822-z",
-    "title": "Comparative modelling of large-scale 3D genome re-arrangements in different viral infections.",
-    "sent_at": "2026-12-16T17:08:42.061303Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.12.13.773664",
     "title": "Linker histone H1.X Interacts with Non-Homologous End Joining and Promotes DNA Double Strand Break Repair",
     "sent_at": "2026-12-16T23:17:47.465765Z",
@@ -557,6 +543,20 @@
     "title": "Nucleosome Stability: Measurement, Determinants, and the Barrier to Transcription.",
     "sent_at": "2026-12-28T19:19:55.796553Z",
     "tier": 3,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.23.776357",
+    "title": "EcDNA condensates self-organise into specialised oncogene regulatory machines",
+    "sent_at": "2026-12-29T01:48:39.989988Z",
+    "tier": 1,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1016/j.isci.2026.118539",
+    "title": "Nucleo-C reveals nucleolar expansion-associated 3D genome reorganization and transcriptional repression during cancer progression.",
+    "sent_at": "2026-12-29T01:48:39.989988Z",
+    "tier": 1,
     "kind": "journal"
   }
 ]
