@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.1111/jnc.70603",
-    "title": "Cytoskeleton-Chromatin Coupling at the Nuclear Interface Shapes Genome Organization and Transcription: From Established Consensus to Emerging Avenues in Neural Research.",
-    "sent_at": "2026-12-19T11:53:25.160114Z",
-    "tier": null,
-    "kind": "journal"
-  },
-  {
-    "doi": "10.1093/nar/gkag1377",
-    "title": "ContextTAD: context-aware boundary learning for TAD calling from Hi-C contact maps.",
-    "sent_at": "2026-12-19T16:55:52.437068Z",
-    "tier": null,
-    "kind": "journal"
-  },
-  {
     "doi": "10.1111/1749-4877.70262",
     "title": "Multi-Organ Transcriptomic and Epigenomic Analyses Reveal Differential Molecular Responses to mRNA and Recombinant Protein Vaccines.",
     "sent_at": "2026-12-20T00:48:15.230037Z",
@@ -557,6 +543,20 @@
     "title": "Indirect-to-direct chromatin engagement licenses enhancers to ensure transcriptional precision and lineage continuity.",
     "sent_at": "2026-12-30T19:51:59.138736Z",
     "tier": 2,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.28.777168",
+    "title": "Multiscale chromatin remodeling and structural protein redistribution during viral infection reshape genome structure-function relationships",
+    "sent_at": "2026-12-30T22:01:49.323375Z",
+    "tier": 1,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1093/nar/gkag1398",
+    "title": "eTRex reveals oncogenic transcriptional regulatory programs across human cancers.",
+    "sent_at": "2026-12-30T22:01:49.323375Z",
+    "tier": 3,
     "kind": "journal"
   }
 ]
