@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.12.16.774517",
-    "title": "Single-molecule visualization of transcription-replication conflicts reveals multiple orientation-dependent stalling and recovery pathways",
-    "sent_at": "2026-12-18T05:11:30.662155Z",
-    "tier": 3,
-    "kind": "preprint"
-  },
-  {
-    "doi": "10.1186/s12943-026-02792-6",
-    "title": "KIF11 inhibition remodels lineage state and sensitizes castration-resistant prostate cancer to antiandrogen therapy via enhancer-promoter looping.",
-    "sent_at": "2026-12-18T05:11:30.662155Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.12.17.774744",
     "title": "Separase coordinates nuclear envelope remodelling and lipid homeostasis during mitosis",
     "sent_at": "2026-12-18T12:38:10.686543Z",
@@ -556,6 +542,20 @@
     "doi": "10.1016/j.bneo.2026.100341",
     "title": "Multihit STAG2 mutations define a high-risk subset of MDS and reveal convergent evolutionary targeting of cohesin.",
     "sent_at": "2026-12-29T23:28:35.635260Z",
+    "tier": 3,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.28.777221",
+    "title": "Spatial Regulation of Heterochromatin Domains in the Mammalian Oocyte Genome",
+    "sent_at": "2026-12-30T02:55:08.026611Z",
+    "tier": 3,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1002/mas.70064",
+    "title": "Top-Down Mass Spectrometry of Histones, Chromatin, and Chromatin Complexes.",
+    "sent_at": "2026-12-30T02:55:08.026611Z",
     "tier": 3,
     "kind": "journal"
   }
