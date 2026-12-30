@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.1126/sciadv.aei4247",
-    "title": "Developmental programming of asynchronous replication timing orchestrates autosomal monoallelic choices.",
-    "sent_at": "2026-12-18T23:44:19.186775+00:00",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
-    "doi": "10.64898/2026.12.18.774843",
-    "title": "PRDM16 couples nuclear architecture to mitotic fidelity to preserve regenerative stromal progenitors",
-    "sent_at": "2026-12-18T23:44:19.186775+00:00",
-    "tier": 2,
-    "kind": "preprint"
-  },
-  {
     "doi": "10.64898/2026.12.18.774843",
     "title": "PRDM16 couples nuclear architecture to mitotic fidelity to preserve regenerative stromal progenitors",
     "sent_at": "2026-12-18T23:44:27.316169Z",
@@ -556,6 +542,20 @@
     "doi": "10.1016/j.jbc.2026.113904",
     "title": "An 840 kb upstream enhancer expands the regulatory landscape of Bdnf in rodent neurons.",
     "sent_at": "2026-12-30T12:09:19.261326Z",
+    "tier": 3,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.24.776643",
+    "title": "Boundary Strength and Domain Scale Shape Enhancer-Promoter Communication in Three-Dimensional Genome",
+    "sent_at": "2026-12-30T14:09:50.492490Z",
+    "tier": 1,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1101/gr.283118.126",
+    "title": "Single-cell analyses reveal conserved yet heterogeneous endoreplication-resistant domains in polyploid trophoblast giant cells.",
+    "sent_at": "2026-12-30T14:09:50.492490Z",
     "tier": 3,
     "kind": "journal"
   }
