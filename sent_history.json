@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.12.17.774868",
-    "title": "EM-rePAINT maps endogenous proteins onto cellular ultrastructure by correlating DNA-PAINT and electron microscopy",
-    "sent_at": "2026-12-18T18:52:59.324117Z",
-    "tier": 2,
-    "kind": "preprint"
-  },
-  {
-    "doi": "10.1093/nar/gkag1381",
-    "title": "Polaris: a versatile and efficient framework for chromatin loop annotation from bulk and single-cell contact maps.",
-    "sent_at": "2026-12-18T18:52:59.324117Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
     "doi": "10.1126/sciadv.aei4247",
     "title": "Developmental programming of asynchronous replication timing orchestrates autosomal monoallelic choices.",
     "sent_at": "2026-12-18T23:44:19.186775+00:00",
@@ -557,6 +543,20 @@
     "title": "Neural commitment reveals noncoding-biased R-loop remodeling in C9orf72-associated amyotrophic lateral sclerosis.",
     "sent_at": "2026-12-30T06:04:03.607228Z",
     "tier": 2,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.23.776162",
+    "title": "The C-terminal region of Dbp9 promotes nucleolar localization and pre-60S particle engagement",
+    "sent_at": "2026-12-30T12:09:19.261326Z",
+    "tier": 2,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1016/j.jbc.2026.113904",
+    "title": "An 840 kb upstream enhancer expands the regulatory landscape of Bdnf in rodent neurons.",
+    "sent_at": "2026-12-30T12:09:19.261326Z",
+    "tier": 3,
     "kind": "journal"
   }
 ]
