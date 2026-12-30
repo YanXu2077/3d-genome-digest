@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.12.18.774843",
-    "title": "PRDM16 couples nuclear architecture to mitotic fidelity to preserve regenerative stromal progenitors",
-    "sent_at": "2026-12-18T23:44:27.316169Z",
-    "tier": 2,
-    "kind": "preprint"
-  },
-  {
-    "doi": "10.1126/sciadv.aei4247",
-    "title": "Developmental programming of asynchronous replication timing orchestrates autosomal monoallelic choices.",
-    "sent_at": "2026-12-18T23:44:27.316169Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
     "doi": "10.1111/jnc.70603",
     "title": "Cytoskeleton-Chromatin Coupling at the Nuclear Interface Shapes Genome Organization and Transcription: From Established Consensus to Emerging Avenues in Neural Research.",
     "sent_at": "2026-12-19T11:53:25.160114Z",
@@ -557,6 +543,20 @@
     "title": "Single-cell analyses reveal conserved yet heterogeneous endoreplication-resistant domains in polyploid trophoblast giant cells.",
     "sent_at": "2026-12-30T14:09:50.492490Z",
     "tier": 3,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.25.776715",
+    "title": "Three-dimensional genome structure of human and monkey brains reveals dark genome topology",
+    "sent_at": "2026-12-30T19:51:59.138736Z",
+    "tier": 1,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1093/nar/gkag1417",
+    "title": "Indirect-to-direct chromatin engagement licenses enhancers to ensure transcriptional precision and lineage continuity.",
+    "sent_at": "2026-12-30T19:51:59.138736Z",
+    "tier": 2,
     "kind": "journal"
   }
 ]
