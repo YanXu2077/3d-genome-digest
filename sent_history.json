@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.12.17.774744",
-    "title": "Separase coordinates nuclear envelope remodelling and lipid homeostasis during mitosis",
-    "sent_at": "2026-12-18T12:38:10.686543Z",
-    "tier": 3,
-    "kind": "preprint"
-  },
-  {
-    "doi": "10.7554/eLife.110525",
-    "title": "A developmentally regulated long-range enhancer-promoter contact mediates human neural development.",
-    "sent_at": "2026-12-18T12:38:10.686543Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.12.17.774868",
     "title": "EM-rePAINT maps endogenous proteins onto cellular ultrastructure by correlating DNA-PAINT and electron microscopy",
     "sent_at": "2026-12-18T18:52:59.324117Z",
@@ -557,6 +543,20 @@
     "title": "Top-Down Mass Spectrometry of Histones, Chromatin, and Chromatin Complexes.",
     "sent_at": "2026-12-30T02:55:08.026611Z",
     "tier": 3,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.23.776480",
+    "title": "The Dynamic and Reconfigurable Architecture of the Nuclear Basket",
+    "sent_at": "2026-12-30T06:04:03.607228Z",
+    "tier": 2,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1016/j.jbc.2026.113905",
+    "title": "Neural commitment reveals noncoding-biased R-loop remodeling in C9orf72-associated amyotrophic lateral sclerosis.",
+    "sent_at": "2026-12-30T06:04:03.607228Z",
+    "tier": 2,
     "kind": "journal"
   }
 ]
