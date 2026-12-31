@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.12.18.775295",
-    "title": "Allele-resolved maps of imprinted gene regulation in the hypothalamus test the kinship theory across mammals",
-    "sent_at": "2026-12-20T07:56:23.705430Z",
-    "tier": 1,
-    "kind": "preprint"
-  },
-  {
-    "doi": "10.1016/j.isci.2026.118469",
-    "title": "YAP1-2α-TAZ heterodimerization promotes BRD4-associated LLPS-like assembly at candidate super enhancers and cancer cell malignancy.",
-    "sent_at": "2026-12-20T07:56:23.705430Z",
-    "tier": 2,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.12.18.775248",
     "title": "Actin binding controls recruitment of MRTF-A to DNA by its partner transcription factor SRF",
     "sent_at": "2026-12-20T12:46:26.709521Z",
@@ -557,6 +543,20 @@
     "title": "Incomplete developmental silencing of cancer-testis antigen BORIS in humanized mouse model promotes cancer susceptibility.",
     "sent_at": "2026-12-31T01:23:56.493216Z",
     "tier": 2,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.18.775249",
+    "title": "Epigenetic dynamics regulate the transition and activation of pancreatic cancer-associated fibroblasts",
+    "sent_at": "2026-12-31T09:45:43.584332Z",
+    "tier": 3,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1016/j.xgen.2026.101488",
+    "title": "Rapid DNA repair suppresses meiotic crossovers in transcriptionally marked genes.",
+    "sent_at": "2026-12-31T09:45:43.584332Z",
+    "tier": 3,
     "kind": "journal"
   }
 ]
