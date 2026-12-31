@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.12.14.773710",
-    "title": "A network of transposable elements regulates the inflammatory response in human sepsis",
-    "sent_at": "2026-12-20T14:23:18.915691Z",
-    "tier": 3,
-    "kind": "preprint"
-  },
-  {
-    "doi": "10.64898/2026.12.13.772483",
-    "title": "Mechanistically distinct chromatinopathies converge on hypomethylated regulatory elements",
-    "sent_at": "2026-12-20T18:42:37.349490Z",
-    "tier": 3,
-    "kind": "preprint"
-  },
-  {
     "doi": "10.64898/2026.12.17.774738",
     "title": "A divergent TATA box-binding protein is essential for protein coding gene transcription in Toxoplasma gondii",
     "sent_at": "2026-12-20T23:46:29.319784Z",
@@ -557,6 +543,20 @@
     "title": "Low-Input CUT&Tag Profiling of DHX9 and H3K27ac in Primary Murine Lineage-Negative Bone Marrow Cells.",
     "sent_at": "2026-12-31T12:14:20.809325Z",
     "tier": 3,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.31.777690",
+    "title": "3D genome remodeling during reprogramming occurs within a pre-existing chromatin landscape",
+    "sent_at": "2026-12-31T18:02:42.493002Z",
+    "tier": 1,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1021/acsnano.6c18953",
+    "title": "Visualizing Internal Structures of Mitotic Chromosomes Using Three-Dimensional Atomic Force Microscopy.",
+    "sent_at": "2026-12-31T18:02:42.493002Z",
+    "tier": 2,
     "kind": "journal"
   }
 ]
