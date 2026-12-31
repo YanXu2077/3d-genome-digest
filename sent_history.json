@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.12.18.775248",
-    "title": "Actin binding controls recruitment of MRTF-A to DNA by its partner transcription factor SRF",
-    "sent_at": "2026-12-20T12:46:26.709521Z",
-    "tier": 2,
-    "kind": "preprint"
-  },
-  {
-    "doi": "10.3389/fnagi.2026.1998676",
-    "title": "Amyloid-β induced APOE KAP1 associated heterochromatin remodeling in monocytes associates with human endogenous retrovirus dysregulation in Alzheimer's disease.",
-    "sent_at": "2026-12-20T12:46:26.709521Z",
-    "tier": 3,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.12.14.773710",
     "title": "A network of transposable elements regulates the inflammatory response in human sepsis",
     "sent_at": "2026-12-20T14:23:18.915691Z",
@@ -556,6 +542,20 @@
     "doi": "10.1016/j.xgen.2026.101488",
     "title": "Rapid DNA repair suppresses meiotic crossovers in transcriptionally marked genes.",
     "sent_at": "2026-12-31T09:45:43.584332Z",
+    "tier": 3,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.28.777128",
+    "title": "scPRIME: path-based regulatory inference and multi-entity embedding for single-cell chromatin accessibility",
+    "sent_at": "2026-12-31T12:14:20.809325Z",
+    "tier": 3,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.3791/75125",
+    "title": "Low-Input CUT&Tag Profiling of DHX9 and H3K27ac in Primary Murine Lineage-Negative Bone Marrow Cells.",
+    "sent_at": "2026-12-31T12:14:20.809325Z",
     "tier": 3,
     "kind": "journal"
   }
