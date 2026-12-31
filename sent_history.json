@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.12.18.774012",
-    "title": "Dispersed transcription initiation occurs within individual promoters",
-    "sent_at": "2026-12-21T05:19:13.761202Z",
-    "tier": 3,
-    "kind": "preprint"
-  },
-  {
-    "doi": "10.1007/s00018-026-06467-9",
-    "title": "ASFV early infection dynamically remodels host chromatin architecture to evade immune responses.",
-    "sent_at": "2026-12-21T14:56:57.890390Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
     "doi": "10.1073/pnas.2601367123",
     "title": "A model of transcriptional bursting dynamics based on coupling between chromatin and enhancer states.",
     "sent_at": "2026-12-21T22:57:56.369494Z",
@@ -557,6 +543,20 @@
     "title": "Zenocutuzumab for Intergenic-NRG1 Rearrangements Identified by Hi-C Sequencing: Case Report.",
     "sent_at": "2026-12-31T20:58:02.437088Z",
     "tier": 3,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.30.777461",
+    "title": "Cleo: Reconstruction of enhancer-based gene regulatory networks from multi-sample single-cell multiomics data augmented by prior knowledge",
+    "sent_at": "2026-12-31T23:56:03.185987Z",
+    "tier": 2,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.64898/2026.12.08.26368777",
+    "title": "From a call to a claim: structural and functional resolution of MECOM -rearranged myeloid neoplasms.",
+    "sent_at": "2026-12-31T23:56:03.185987Z",
+    "tier": 2,
     "kind": "journal"
   }
 ]
