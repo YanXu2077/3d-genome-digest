@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.1111/1749-4877.70262",
-    "title": "Multi-Organ Transcriptomic and Epigenomic Analyses Reveal Differential Molecular Responses to mRNA and Recombinant Protein Vaccines.",
-    "sent_at": "2026-12-20T00:48:15.230037Z",
-    "tier": 3,
-    "kind": "journal"
-  },
-  {
-    "doi": "10.1016/j.xplc.2026.102262",
-    "title": "Harnessing haplotype-resolved genome assemblies to unveil allelic imbalance in heterozygous plants.",
-    "sent_at": "2026-12-20T05:29:15.263079Z",
-    "tier": 3,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.12.18.775295",
     "title": "Allele-resolved maps of imprinted gene regulation in the hypothalamus test the kinship theory across mammals",
     "sent_at": "2026-12-20T07:56:23.705430Z",
@@ -557,6 +543,20 @@
     "title": "eTRex reveals oncogenic transcriptional regulatory programs across human cancers.",
     "sent_at": "2026-12-30T22:01:49.323375Z",
     "tier": 3,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.28.777113",
+    "title": "Growth-Dependent Chromosome Remodeling Preferentially Positions Ribosomal RNA Promoters in RNAP-Accessible Regions in Escherichia coli",
+    "sent_at": "2026-12-31T01:23:56.493216Z",
+    "tier": 3,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1073/pnas.2601823124",
+    "title": "Incomplete developmental silencing of cancer-testis antigen BORIS in humanized mouse model promotes cancer susceptibility.",
+    "sent_at": "2026-12-31T01:23:56.493216Z",
+    "tier": 2,
     "kind": "journal"
   }
 ]
