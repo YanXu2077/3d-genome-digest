@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.12.17.774738",
-    "title": "A divergent TATA box-binding protein is essential for protein coding gene transcription in Toxoplasma gondii",
-    "sent_at": "2026-12-20T23:46:29.319784Z",
-    "tier": 3,
-    "kind": "preprint"
-  },
-  {
-    "doi": "10.1016/j.jhepr.2026.102134",
-    "title": "Nuclear Speckles Drive Hepatitis Delta Virus Replication via hnRNP K.",
-    "sent_at": "2026-12-20T23:46:29.319784Z",
-    "tier": 3,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.12.18.774012",
     "title": "Dispersed transcription initiation occurs within individual promoters",
     "sent_at": "2026-12-21T05:19:13.761202Z",
@@ -557,6 +543,20 @@
     "title": "Visualizing Internal Structures of Mitotic Chromosomes Using Three-Dimensional Atomic Force Microscopy.",
     "sent_at": "2026-12-31T18:02:42.493002Z",
     "tier": 2,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.30.777507",
+    "title": "Comparative imaging of dense fluorescence signals in polytenechromosomes using SIM and SMLM",
+    "sent_at": "2026-12-31T20:58:02.437088Z",
+    "tier": 2,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1016/j.jtho.2026.106270",
+    "title": "Zenocutuzumab for Intergenic-NRG1 Rearrangements Identified by Hi-C Sequencing: Case Report.",
+    "sent_at": "2026-12-31T20:58:02.437088Z",
+    "tier": 3,
     "kind": "journal"
   }
 ]
