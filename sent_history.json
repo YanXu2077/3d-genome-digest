@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.1073/pnas.2601367123",
-    "title": "A model of transcriptional bursting dynamics based on coupling between chromatin and enhancer states.",
-    "sent_at": "2026-12-21T22:57:56.369494Z",
-    "tier": 2,
-    "kind": "journal"
-  },
-  {
-    "doi": "10.64898/2026.12.18.775362",
-    "title": "Train-C: multiplexed and combinatorial profiling of transcription factor-associated chromatin contacts",
-    "sent_at": "2026-12-22T06:36:09.535348Z",
-    "tier": 1,
-    "kind": "preprint"
-  },
-  {
     "doi": "10.1101/gr.282639.126",
     "title": "The human transcription factor occupancy landscape viewed using high-resolution in situ base-conversion strand-specific single-molecule chromatin accessibility mapping.",
     "sent_at": "2026-12-22T06:36:09.535348Z",
@@ -557,6 +543,20 @@
     "title": "From a call to a claim: structural and functional resolution of MECOM -rearranged myeloid neoplasms.",
     "sent_at": "2026-12-31T23:56:03.185987Z",
     "tier": 2,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.30.777617",
+    "title": "AlphaGenome-Predicted Molecular Sensitivity Characterizes Human Gene Architecture Beyond Sequence Composition and Evolutionary Conservation",
+    "sent_at": "2027-01-01T02:41:39.038573Z",
+    "tier": 3,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1002/advs.78327",
+    "title": "Epigenetic Reprogramming of Microglia Drives Synaptic Pruning and Cognitive Impairment in Fetal Growth Restriction Offspring via the DUSP7/ERK Pathway.",
+    "sent_at": "2027-01-01T02:41:39.038573Z",
+    "tier": 3,
     "kind": "journal"
   }
 ]
