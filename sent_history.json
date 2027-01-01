@@ -1,12 +1,5 @@
 [
   {
-    "doi": "10.1093/nar/gkag1385",
-    "title": "PEhub reveals the hierarchical organization of multi-way enhancer hubs in the human brain.",
-    "sent_at": "2026-12-22T21:26:59.216812Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.12.16.774452",
     "title": "PeakSig: a web server for genomic interval enrichment and locus-level regulatory annotation",
     "sent_at": "2026-12-23T02:10:20.769457Z",
@@ -556,6 +549,13 @@
     "doi": "10.3389/fcell.2026.2017258",
     "title": "Profilin 1 loss disrupts nuclear envelope architecture and genome stability transcriptional programs.",
     "sent_at": "2027-01-01T21:19:09.029199Z",
+    "tier": 3,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.1128/spectrum.02845-26",
+    "title": "Osmium tetroxide fixation facilitates analysis of the phase-separation nature of bacterial cells.",
+    "sent_at": "2027-01-01T23:59:37.218924Z",
     "tier": 3,
     "kind": "journal"
   }
