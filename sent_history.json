@@ -1,12 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.12.18.775202",
-    "title": "SEAReg decodes multi-scale chromatin regulation from spatial epigenomics data across diverse tissues, modalities and developmental stages",
-    "sent_at": "2026-12-22T15:50:33.714786Z",
-    "tier": 3,
-    "kind": "preprint"
-  },
-  {
     "doi": "10.1093/hropen/hoag110",
     "title": "Biop-C: a low-input chromatin conformation capture assay enables genome-wide detection of balanced and unbalanced rearrangements in preimplantation human embryos.",
     "sent_at": "2026-12-22T15:50:33.714786Z",
@@ -557,6 +550,13 @@
     "title": "Loop extrusion dynamics and cooperative activation independently regulate enhancer-driven transcription.",
     "sent_at": "2027-01-01T07:29:15.164993Z",
     "tier": 1,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.1016/j.ctarc.2026.101620",
+    "title": "Enhancer reprogramming as a central epigenetic mechanism in cancer development and progression.",
+    "sent_at": "2027-01-01T12:39:49.124948Z",
+    "tier": 3,
     "kind": "journal"
   }
 ]
