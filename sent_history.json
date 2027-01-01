@@ -1,12 +1,5 @@
 [
   {
-    "doi": "10.1101/gr.282639.126",
-    "title": "The human transcription factor occupancy landscape viewed using high-resolution in situ base-conversion strand-specific single-molecule chromatin accessibility mapping.",
-    "sent_at": "2026-12-22T06:36:09.535348Z",
-    "tier": 2,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.12.18.775202",
     "title": "SEAReg decodes multi-scale chromatin regulation from spatial epigenomics data across diverse tissues, modalities and developmental stages",
     "sent_at": "2026-12-22T15:50:33.714786Z",
@@ -557,6 +550,13 @@
     "title": "Epigenetic Reprogramming of Microglia Drives Synaptic Pruning and Cognitive Impairment in Fetal Growth Restriction Offspring via the DUSP7/ERK Pathway.",
     "sent_at": "2027-01-01T02:41:39.038573Z",
     "tier": 3,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.1016/j.molcel.2026.12.014",
+    "title": "Loop extrusion dynamics and cooperative activation independently regulate enhancer-driven transcription.",
+    "sent_at": "2027-01-01T07:29:15.164993Z",
+    "tier": 1,
     "kind": "journal"
   }
 ]
