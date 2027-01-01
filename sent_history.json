@@ -1,12 +1,5 @@
 [
   {
-    "doi": "10.1093/hropen/hoag110",
-    "title": "Biop-C: a low-input chromatin conformation capture assay enables genome-wide detection of balanced and unbalanced rearrangements in preimplantation human embryos.",
-    "sent_at": "2026-12-22T15:50:33.714786Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.12.16.774602",
     "title": "Coordinated expression of neighbouring genes is favoured over enhancer retargeting during B-cell differentiation",
     "sent_at": "2026-12-22T21:26:59.216812Z",
@@ -556,6 +549,13 @@
     "doi": "10.1016/j.ctarc.2026.101620",
     "title": "Enhancer reprogramming as a central epigenetic mechanism in cancer development and progression.",
     "sent_at": "2027-01-01T12:39:49.124948Z",
+    "tier": 3,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.1016/j.bbamcr.2026.120264",
+    "title": "BRD4 regulates Aurora B kinase activity.",
+    "sent_at": "2027-01-01T16:54:26.738349Z",
     "tier": 3,
     "kind": "journal"
   }
