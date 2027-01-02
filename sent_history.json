@@ -1,12 +1,5 @@
 [
   {
-    "doi": "10.1093/nar/gkag1399",
-    "title": "The CTCF paralog CTCFL/BORIS relaxes CTCF-mediated 3D genome organization and contributes to transcriptional reprogramming in ovarian cancer.",
-    "sent_at": "2026-12-23T11:22:48.675820Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.12.21.775705",
     "title": "Bimodularity of M18BP1/Knl2 enables evolutionary uncoupling of centromere inheritance and chromosome condensation",
     "sent_at": "2026-12-23T18:58:56.785419Z",
@@ -558,5 +551,12 @@
     "sent_at": "2027-01-02T06:55:30.812897Z",
     "tier": 2,
     "kind": "journal"
+  },
+  {
+    "doi": "10.64898/2026.12.27.776940",
+    "title": "Multimodal response QTLs, 3D chromatin structure, and deep learning reveal regulatory mechanisms underlying osteoarthritis risk",
+    "sent_at": "2027-01-02T11:19:42.795593Z",
+    "tier": null,
+    "kind": "preprint"
   }
 ]
