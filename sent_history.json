@@ -1,12 +1,5 @@
 [
   {
-    "doi": "10.1109/TCBBIO.2026.3766314",
-    "title": "InferC: Inferring Chromatin Architecture and Developmental Potential using Single-cell Chromatin Accessibility.",
-    "sent_at": "2026-12-23T02:10:20.769457Z",
-    "tier": 1,
-    "kind": "journal"
-  },
-  {
     "doi": "10.1093/nar/gkag1399",
     "title": "The CTCF paralog CTCFL/BORIS relaxes CTCF-mediated 3D genome organization and contributes to transcriptional reprogramming in ovarian cancer.",
     "sent_at": "2026-12-23T11:22:48.675820Z",
@@ -557,6 +550,13 @@
     "title": "Origin and gene regulatory landscape of developing zebrafish meninges.",
     "sent_at": "2027-01-02T02:38:10.747754Z",
     "tier": 3,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.1016/j.cis.2026.104135",
+    "title": "Biomolecular condensates and their pathologies: A colloidal, interfacial, and transport perspective.",
+    "sent_at": "2027-01-02T06:55:30.812897Z",
+    "tier": 2,
     "kind": "journal"
   }
 ]
