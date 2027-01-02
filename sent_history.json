@@ -1,19 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.12.21.775705",
-    "title": "Bimodularity of M18BP1/Knl2 enables evolutionary uncoupling of centromere inheritance and chromosome condensation",
-    "sent_at": "2026-12-23T18:58:56.785419Z",
-    "tier": 1,
-    "kind": "preprint"
-  },
-  {
-    "doi": "10.7554/eLife.111922",
-    "title": "Preferential formation of NUP98::KDM5A condensates at specific H3K4me3-rich loci drives leukemogenic gene expression.",
-    "sent_at": "2026-12-23T18:58:56.785419Z",
-    "tier": 2,
-    "kind": "journal"
-  },
-  {
     "doi": "10.64898/2026.12.15.774365",
     "title": "DNA Secondary Structure as a Determinant of Protein--DNA Co-Condensate Material Properties",
     "sent_at": "2026-12-24T00:12:49.462654Z",
@@ -558,5 +544,19 @@
     "sent_at": "2027-01-02T11:19:42.795593Z",
     "tier": null,
     "kind": "preprint"
+  },
+  {
+    "doi": "10.64898/2026.12.21.775952",
+    "title": "Decoupling optical sectioning from spot detection for quantitative 3D smFISH",
+    "sent_at": "2027-01-02T15:38:37.538745Z",
+    "tier": 3,
+    "kind": "preprint"
+  },
+  {
+    "doi": "10.1093/bioadv/vbag380",
+    "title": "ATLAS: a package for multiomic single-cell trajectory inference.",
+    "sent_at": "2027-01-02T15:38:37.538745Z",
+    "tier": 3,
+    "kind": "journal"
   }
 ]
