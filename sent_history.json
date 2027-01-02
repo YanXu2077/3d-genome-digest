@@ -1,12 +1,5 @@
 [
   {
-    "doi": "10.64898/2026.12.15.774365",
-    "title": "DNA Secondary Structure as a Determinant of Protein--DNA Co-Condensate Material Properties",
-    "sent_at": "2026-12-24T00:12:49.462654Z",
-    "tier": 2,
-    "kind": "preprint"
-  },
-  {
     "doi": "10.1093/nar/gkag1402",
     "title": "Dissociation of RNase H1 from heterochromatin promotes NuRD complex recruitment and DNA damage repair.",
     "sent_at": "2026-12-24T00:12:49.462654Z",
@@ -556,6 +549,13 @@
     "doi": "10.1093/bioadv/vbag380",
     "title": "ATLAS: a package for multiomic single-cell trajectory inference.",
     "sent_at": "2027-01-02T15:38:37.538745Z",
+    "tier": 3,
+    "kind": "journal"
+  },
+  {
+    "doi": "10.3389/fgene.2026.1987958",
+    "title": "The landscape of enhancers and super-enhancers in human maxillary sinus mesenchymal stem cells during osteogenic differentiation.",
+    "sent_at": "2027-01-02T18:13:51.641240Z",
     "tier": 3,
     "kind": "journal"
   }
